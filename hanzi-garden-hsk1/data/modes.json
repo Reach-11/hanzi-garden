@@ -1,0 +1,56 @@
+[
+  [
+    "pinyin",
+    "Pinyin",
+    "Ear",
+    "Pinyin"
+  ],
+  [
+    "cards",
+    "Flashcards",
+    "Layers",
+    "Cards"
+  ],
+  [
+    "tones",
+    "Tone practice",
+    "AudioLines",
+    "Tones"
+  ],
+  [
+    "write",
+    "Stroke order",
+    "Brush",
+    "Writing"
+  ],
+  [
+    "speak",
+    "Pronunciation",
+    "Mic",
+    "Speak"
+  ],
+  [
+    "grammar",
+    "Grammar",
+    "BookText",
+    "Grammar"
+  ],
+  [
+    "sentences",
+    "Build sentences",
+    "NotebookPen",
+    "Sentences"
+  ],
+  [
+    "conversation",
+    "Conversation",
+    "MessageCircle",
+    "Chat"
+  ],
+  [
+    "quiz",
+    "Lesson quiz",
+    "ClipboardCheck",
+    "Quiz"
+  ]
+]

@@ -55,3 +55,7 @@ yarn-error.log*
 Thumbs.db
 
 /local/release-files.json
+
+# Browser tests
+/test-results/
+/playwright-report/

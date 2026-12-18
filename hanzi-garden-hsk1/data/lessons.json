@@ -1,0 +1,1624 @@
+[
+  {
+    "title": "Hello",
+    "zh": "你好",
+    "deck": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "chars": "你好您们对不起没关系",
+    "extra": "一二三十八六",
+    "english": "Hello",
+    "rule": "Use 你 for one person and 你们 for a group. Choose 您 for a respectful greeting. If someone apologizes with 对不起, reassure them with 没关系.",
+    "note": "Write nǐ hǎo with two third tones. In speech, raise the first syllable to ní before hǎo.",
+    "cn": "你们好！",
+    "py": "Nǐmen hǎo!",
+    "en": "Hello, everyone!",
+    "km": "សួស្តីអ្នកទាំងអស់គ្នា!",
+    "task": "Greet a teacher first, then a group of classmates.",
+    "sb": "2–7",
+    "wb": "1–4",
+    "cb": "2–3",
+    "id": 1,
+    "scene": {
+      "title": "Meeting your teacher",
+      "form": "Person + 好",
+      "rule": "Greet one person with 你好. For a group, add 们 to 你 before 好.",
+      "turns": [
+        {
+          "cn": "你好！",
+          "py": "Nǐ hǎo!",
+          "en": "Hello!",
+          "tiles": [
+            "老师",
+            "您",
+            "好"
+          ],
+          "reply": "老师您好！",
+          "rpy": "Lǎoshī nín hǎo!",
+          "ren": "Hello, teacher!",
+          "km": "ជម្រាបសួរលោកគ្រូ!",
+          "why": "Address the teacher first. 您 shows respect.",
+          "voice": "talk1-0-",
+          "partnerKm": "សួស្តី!",
+          "reasonKm": "ហៅ 老师 មុនសួរសុខទុក្ខ។ 您 បង្ហាញការគោរព។"
+        },
+        {
+          "cn": "这是我的学生。",
+          "py": "Zhè shì wǒ de xuésheng.",
+          "en": "These are my students.",
+          "tiles": [
+            "你们",
+            "好"
+          ],
+          "reply": "你们好！",
+          "rpy": "Nǐmen hǎo!",
+          "ren": "Hello, everyone!",
+          "km": "សួស្តីអ្នកទាំងអស់គ្នា!",
+          "why": "你们 addresses the whole group.",
+          "voice": "talk1-1-",
+          "partnerKm": "ទាំងនេះជាសិស្សរបស់ខ្ញុំ។",
+          "reasonKm": "你们 សំដៅលើមនុស្សច្រើននាក់។"
+        },
+        {
+          "cn": "对不起！",
+          "py": "Duìbuqǐ!",
+          "en": "Sorry!",
+          "tiles": [
+            "没",
+            "关系"
+          ],
+          "reply": "没关系。",
+          "rpy": "Méi guānxi.",
+          "ren": "It’s okay.",
+          "km": "មិនអីទេ។",
+          "why": "Use 没关系 to reassure someone after an apology.",
+          "voice": "talk1-2-",
+          "partnerKm": "សុំទោស!",
+          "reasonKm": "ឆ្លើយ 没关系 ពេលគេសុំទោស។"
+        }
+      ]
+    },
+    "khmer": [
+      "សួស្តី",
+      "អ្នកដែលយើងសួរសុខទុក្ខ + 好",
+      "ប្រើ 你好 ពេលជួបមិត្តម្នាក់។ ពេលសួរសុខទុក្ខមនុស្សច្រើននាក់ បន្ថែម 们 ក្រោយ 你។",
+      "បើចង់បង្ហាញការគោរព ប្រើ 您 ជំនួស 你។ បើមានគេសុំទោសដោយនិយាយថា 对不起 អាចឆ្លើយថា 没关系។",
+      "សរសេរ nǐ hǎo ប៉ុន្តែពេលនិយាយ សំឡេងទីបីពីរជាប់គ្នា ត្រូវបញ្ចេញសំឡេងទីមួយឱ្យឡើងដូច ní។",
+      "ជួបគ្រូ",
+      "សួស្តី!",
+      "ទាំងនេះជាសិស្សរបស់ខ្ញុំ។",
+      "សុំទោស!"
+    ]
+  },
+  {
+    "title": "Thank you",
+    "zh": "谢谢你",
+    "deck": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "chars": "谢不客气再见",
+    "extra": "口山小",
+    "english": "Thank you",
+    "rule": "Use 谢谢 or 谢谢你 to thank someone. Reply with 不谢 or 不客气. When you leave, say 再见.",
+    "note": "The second xie in 谢谢 is light. 不 is usually bù, but rises to bú before a fourth tone, as in bú kèqi.",
+    "cn": "谢谢你！不客气！",
+    "py": "Xièxie nǐ! Bú kèqi!",
+    "en": "Thank you! You’re welcome!",
+    "km": "អរគុណអ្នក! មិនបាច់គួរសមទេ!",
+    "task": "Thank a friend, give the short reply and then say goodbye.",
+    "sb": "8–13",
+    "wb": "5–8",
+    "cb": "4",
+    "id": 2,
+    "scene": {
+      "title": "Returning a book",
+      "form": "谢谢 + person",
+      "rule": "Put the person you are thanking after 谢谢. If the listener is obvious, 谢谢 works by itself.",
+      "turns": [
+        {
+          "cn": "给你书。",
+          "py": "Gěi nǐ shū.",
+          "en": "Here’s your book.",
+          "tiles": [
+            "谢谢",
+            "你"
+          ],
+          "reply": "谢谢你！",
+          "rpy": "Xièxie nǐ!",
+          "ren": "Thank you!",
+          "km": "អរគុណអ្នក!",
+          "why": "谢谢 is the action. 你 names the person you thank.",
+          "voice": "talk2-0-",
+          "partnerKm": "នេះជាសៀវភៅរបស់អ្នក។",
+          "reasonKm": "ដាក់ 你 ដែលជាអ្នកទទួលការអរគុណ ក្រោយ 谢谢។"
+        },
+        {
+          "cn": "也谢谢你！",
+          "py": "Yě xièxie nǐ!",
+          "en": "Thank you, too!",
+          "tiles": [
+            "不",
+            "客气"
+          ],
+          "reply": "不客气。",
+          "rpy": "Bú kèqi.",
+          "ren": "You’re welcome.",
+          "km": "មិនបាច់គួរសមទេ។",
+          "why": "不 comes before 客气. Together they make a polite reply to thanks.",
+          "voice": "talk2-1-",
+          "partnerKm": "ខ្ញុំក៏អរគុណអ្នកដែរ!",
+          "reasonKm": "ដាក់ 不 មុន 客气។ ប្រើពាក្យនេះឆ្លើយតបនឹងការអរគុណ។"
+        },
+        {
+          "cn": "再见！",
+          "py": "Zàijiàn!",
+          "en": "Goodbye!",
+          "tiles": [
+            "老师",
+            "再见"
+          ],
+          "reply": "老师再见！",
+          "rpy": "Lǎoshī zàijiàn!",
+          "ren": "Goodbye, teacher!",
+          "km": "លាហើយលោកគ្រូ!",
+          "why": "Address your teacher with 老师, then say 再见.",
+          "voice": "talk2-2-",
+          "partnerKm": "លាហើយ!",
+          "reasonKm": "ហៅ 老师 មុន រួចនិយាយថា 再见។"
+        }
+      ]
+    },
+    "khmer": [
+      "អរគុណ",
+      "谢谢 + អ្នកដែលយើងអរគុណ",
+      "ភាសាខ្មែរនិយាយថា «អរគុណអ្នក»។ ភាសាចិនក៏ដាក់ 你 ក្រោយ 谢谢 ដែរ។ អាចនិយាយតែ 谢谢 ក៏បាន។",
+      "ពេលគេអរគុណ ឆ្លើយថា 不客气 ឬ 不谢។ ប្រើ 再见 ពេលលាគ្នា។",
+      "ព្យាង្គ xie ទីពីរក្នុង 谢谢 ខ្លីនិងស្រាល។ មុនសំឡេងទីបួន ដូចជា kè អាន 不 ថា bú។",
+      "ប្រគល់សៀវភៅវិញ",
+      "នេះជាសៀវភៅរបស់អ្នក។",
+      "ខ្ញុំក៏អរគុណអ្នកដែរ!",
+      "លាហើយ!"
+    ]
+  },
+  {
+    "title": "Names",
+    "zh": "你叫什么名字",
+    "english": "What’s your name?",
+    "rule": "Use 叫 before a name and 是 before a role or nationality. 什么 stays where the unknown information belongs. Add 吗 to turn a statement into a yes-or-no question.",
+    "note": "The second syllables of shénme, míngzi and xuésheng are short and unmarked. Keep them light.",
+    "cn": "我叫李月。我是学生。",
+    "py": "Wǒ jiào Lǐ Yuè. Wǒ shì xuésheng.",
+    "en": "My name is Li Yue. I’m a student.",
+    "km": "ខ្ញុំឈ្មោះលី យៀ។ ខ្ញុំជាសិស្ស។",
+    "task": "Introduce yourself with your own name. Ask someone whether they are a teacher.",
+    "sb": "14–21",
+    "wb": "9–16",
+    "cb": "5–6",
+    "deck": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "chars": "叫什么名字我是老师吗学生人",
+    "extra": "李月中国美",
+    "id": 3,
+    "scene": {
+      "title": "A new classmate",
+      "form": "Subject + 叫 + name",
+      "rule": "Start with the person, then 叫, then the name. Replace the name with 什么名字 to ask for it.",
+      "turns": [
+        {
+          "cn": "你叫什么名字？",
+          "py": "Nǐ jiào shénme míngzi?",
+          "en": "What’s your name?",
+          "tiles": [
+            "我",
+            "叫",
+            "李月"
+          ],
+          "reply": "我叫李月。",
+          "rpy": "Wǒ jiào Lǐ Yuè.",
+          "ren": "My name is Li Yue.",
+          "km": "ខ្ញុំឈ្មោះលី យៀ។",
+          "why": "Put your name directly after 叫.",
+          "voice": "talk3-0-",
+          "partnerKm": "អ្នកឈ្មោះអ្វី?",
+          "reasonKm": "ដាក់ឈ្មោះផ្ទាល់បន្ទាប់ពី 叫។"
+        },
+        {
+          "cn": "你是老师吗？",
+          "py": "Nǐ shì lǎoshī ma?",
+          "en": "Are you a teacher?",
+          "tiles": [
+            "我",
+            "不是",
+            "老师"
+          ],
+          "reply": "我不是老师。",
+          "rpy": "Wǒ bú shì lǎoshī.",
+          "ren": "I’m not a teacher.",
+          "km": "ខ្ញុំមិនមែនជាគ្រូទេ។",
+          "why": "Put 不 before 是 to deny a role.",
+          "voice": "talk3-1-",
+          "partnerKm": "តើអ្នកជាគ្រូមែនទេ?",
+          "reasonKm": "ដាក់ 不 មុន 是 ដើម្បីបដិសេធ។"
+        },
+        {
+          "cn": "你是学生吗？",
+          "py": "Nǐ shì xuésheng ma?",
+          "en": "Are you a student?",
+          "tiles": [
+            "我",
+            "是",
+            "学生"
+          ],
+          "reply": "我是学生。",
+          "rpy": "Wǒ shì xuésheng.",
+          "ren": "I’m a student.",
+          "km": "ខ្ញុំជាសិស្ស។",
+          "why": "Use 是 to connect a person to a role.",
+          "voice": "talk3-2-",
+          "partnerKm": "តើអ្នកជាសិស្សមែនទេ?",
+          "reasonKm": "ប្រើ 是 ភ្ជាប់មនុស្សនឹងតួនាទី។"
+        }
+      ]
+    },
+    "khmer": [
+      "ឈ្មោះ",
+      "ប្រធាន + 叫 + ឈ្មោះ",
+      "និយាយថាអ្នកណាមុន រួចដាក់ 叫 ហើយបន្តដោយឈ្មោះ។ បើចង់សួរឈ្មោះ ជំនួសឈ្មោះដោយ 什么名字។",
+      "ប្រើ 是 ប្រាប់មុខរបរ ឬសញ្ជាតិ។ បន្ថែម 吗 នៅចុងប្រយោគ ដើម្បីសួរថាតើពិតឬទេ។",
+      "អានព្យាង្គចុងក្រោយនៃ shénme, míngzi និង xuésheng ឱ្យខ្លីនិងស្រាល។",
+      "មិត្តរួមថ្នាក់ថ្មី",
+      "អ្នកឈ្មោះអ្វី?",
+      "តើអ្នកជាគ្រូមែនទេ?",
+      "តើអ្នកជាសិស្សមែនទេ?"
+    ]
+  },
+  {
+    "title": "My teacher",
+    "zh": "她是我的汉语老师",
+    "english": "She is my Chinese teacher",
+    "rule": "Put the owner before 的 and the noun after it. 我的书 means “my book.” Use 谁 for a person and 哪 for a choice. A short 你呢 returns a question.",
+    "note": "He and she both sound like tā. Read the written forms 他 and 她 to tell them apart.",
+    "cn": "她是谁？她是我的朋友。",
+    "py": "Tā shì shéi? Tā shì wǒ de péngyou.",
+    "en": "Who is she? She’s my friend.",
+    "km": "នាងជាអ្នកណា? នាងជាមិត្តរបស់ខ្ញុំ។",
+    "task": "Ask which country a classmate comes from, then ask “What about you?”",
+    "sb": "22–29",
+    "wb": "17–24",
+    "cb": "7–8",
+    "deck": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "chars": "她谁的汉语哪国呢他同学朋友",
+    "extra": "",
+    "id": 4,
+    "scene": {
+      "title": "Looking at a class photo",
+      "form": "Owner + 的 + noun",
+      "rule": "To ask “whose,” replace the owner with 谁. Keep 的 in the same place.",
+      "turns": [
+        {
+          "cn": "她是谁？",
+          "py": "Tā shì shéi?",
+          "en": "Who is she?",
+          "tiles": [
+            "她",
+            "是",
+            "我的",
+            "汉语",
+            "老师"
+          ],
+          "reply": "她是我的汉语老师。",
+          "rpy": "Tā shì wǒ de Hànyǔ lǎoshī.",
+          "ren": "She’s my Chinese teacher.",
+          "km": "នាងជាគ្រូភាសាចិនរបស់ខ្ញុំ។",
+          "why": "我的 comes before the person you are describing.",
+          "voice": "talk4-0-",
+          "partnerKm": "នាងជាអ្នកណា?",
+          "reasonKm": "ដាក់ 我的 មុខ 汉语老师។"
+        },
+        {
+          "cn": "她是哪国人？",
+          "py": "Tā shì nǎ guó rén?",
+          "en": "What country is she from?",
+          "tiles": [
+            "她",
+            "是",
+            "中国人"
+          ],
+          "reply": "她是中国人。",
+          "rpy": "Tā shì Zhōngguó rén.",
+          "ren": "She’s Chinese.",
+          "km": "នាងជាជនជាតិចិន។",
+          "why": "Put 人 after a country to describe nationality.",
+          "voice": "talk4-1-",
+          "partnerKm": "នាងជាជនជាតិអ្វី?",
+          "reasonKm": "បន្ថែម 人 ក្រោយឈ្មោះប្រទេសដើម្បីប្រាប់សញ្ជាតិ។"
+        },
+        {
+          "cn": "他呢？",
+          "py": "Tā ne?",
+          "en": "What about him?",
+          "tiles": [
+            "他",
+            "是",
+            "我的",
+            "朋友"
+          ],
+          "reply": "他是我的朋友。",
+          "rpy": "Tā shì wǒ de péngyou.",
+          "ren": "He’s my friend.",
+          "km": "គាត់ជាមិត្តរបស់ខ្ញុំ។",
+          "why": "他 refers to a man. 我的朋友 means “my friend.”",
+          "voice": "talk4-2-",
+          "partnerKm": "ចុះគាត់វិញ?",
+          "reasonKm": "他 សំដៅលើបុរស។ 我的朋友 គឺមិត្តរបស់ខ្ញុំ។"
+        }
+      ]
+    },
+    "khmer": [
+      "គ្រូរបស់ខ្ញុំ",
+      "ម្ចាស់ + 的 + នាម",
+      "ខ្មែរថា «សៀវភៅរបស់ខ្ញុំ»។ ចិនដាក់ម្ចាស់មុន គឺ 我 + 的 + 书។",
+      "ប្រើ 谁 សួរអំពីមនុស្ស និង 哪 សួរថាមួយណា។ 你呢 មានន័យថា «ចុះអ្នកវិញ?»។",
+      "他 និង 她 អានថា tā ដូចគ្នា។ 他 សម្គាល់បុរស ចំណែក 她 សម្គាល់ស្ត្រី។",
+      "មើលរូបថតថ្នាក់រៀន",
+      "នាងជាអ្នកណា?",
+      "នាងជាជនជាតិអ្វី?",
+      "ចុះគាត់វិញ?"
+    ]
+  },
+  {
+    "title": "Family & age",
+    "zh": "她女儿今年二十岁",
+    "english": "Her daughter is twenty this year",
+    "rule": "Use 有 to say who is in your family. Count family members with 口. For age, put a number before 岁. Ask a child 几岁 or use 多大 for a more general age question.",
+    "note": "Make 12 with 十 and 二. Reverse the order for 20, 二十. Add 一 to the end to make 21, 二十一.",
+    "cn": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "en": "There are four people in my family.",
+    "km": "គ្រួសារខ្ញុំមានសមាជិកបួននាក់។",
+    "task": "Say how many people are in your family and how old you are this year.",
+    "sb": "30–39",
+    "wb": "25–32",
+    "cb": "9–11",
+    "deck": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      190,
+      191
+    ],
+    "chars": "家有口女儿几岁了今年多大一二三四五六七八九十",
+    "extra": "零两",
+    "id": 5,
+    "scene": {
+      "title": "Talking about family",
+      "form": "Person + number + 岁",
+      "rule": "Give an age directly after the person or time expression. Omit 是.",
+      "turns": [
+        {
+          "cn": "你家有几口人？",
+          "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "en": "How many people are in your family?",
+          "tiles": [
+            "我家",
+            "有",
+            "四",
+            "口",
+            "人"
+          ],
+          "reply": "我家有四口人。",
+          "rpy": "Wǒ jiā yǒu sì kǒu rén.",
+          "ren": "There are four people in my family.",
+          "km": "គ្រួសារខ្ញុំមានសមាជិកបួននាក់។",
+          "why": "Count family members with 口 between 四 and 人.",
+          "voice": "talk5-0-",
+          "partnerKm": "គ្រួសារអ្នកមានប៉ុន្មាននាក់?",
+          "reasonKm": "ដាក់ 口 ចន្លោះចំនួននិង 人 ដើម្បីរាប់សមាជិកគ្រួសារ។"
+        },
+        {
+          "cn": "你今年多大？",
+          "py": "Nǐ jīnnián duō dà?",
+          "en": "How old are you this year?",
+          "tiles": [
+            "我",
+            "今年",
+            "二十",
+            "岁"
+          ],
+          "reply": "我今年二十岁。",
+          "rpy": "Wǒ jīnnián èrshí suì.",
+          "ren": "I’m twenty this year.",
+          "km": "ឆ្នាំនេះខ្ញុំអាយុម្ភៃឆ្នាំ។",
+          "why": "Put 今年 after 我 in this pattern. 二十 means twenty.",
+          "voice": "talk5-1-",
+          "partnerKm": "ឆ្នាំនេះអ្នកអាយុប៉ុន្មាន?",
+          "reasonKm": "今年 មានន័យថាឆ្នាំនេះ។ 二十 គឺ ២០។"
+        },
+        {
+          "cn": "你妹妹几岁？",
+          "py": "Nǐ mèimei jǐ suì?",
+          "en": "How old is your little sister?",
+          "tiles": [
+            "她",
+            "八",
+            "岁"
+          ],
+          "reply": "她八岁。",
+          "rpy": "Tā bā suì.",
+          "ren": "She’s eight.",
+          "km": "នាងអាយុប្រាំបីឆ្នាំ។",
+          "why": "Use 岁 after the age. There is no need for 是.",
+          "voice": "talk5-2-",
+          "partnerKm": "ប្អូនស្រីអ្នកអាយុប៉ុន្មានឆ្នាំ?",
+          "reasonKm": "ដាក់ 岁 ក្រោយអាយុ ដោយមិនចាំបាច់ប្រើ 是។"
+        }
+      ]
+    },
+    "khmer": [
+      "គ្រួសារ និងអាយុ",
+      "មនុស្ស + ចំនួន + 岁",
+      "ភាសាខ្មែរប្រើ «អាយុ ៨ ឆ្នាំ»។ ភាសាចិននិយាយថា 八岁 ដោយមិនប្រើ 是។",
+      "ប្រើ 有 ដើម្បីប្រាប់ថាមាន និង 口 ដើម្បីរាប់សមាជិកគ្រួសារ។ ប្រើ 几岁 សួរអាយុកុមារ ឬ 多大 សួរអាយុទូទៅ។",
+      "十二 គឺ ១២។ ប្ដូរលំដាប់ទៅជា 二十 គឺ ២០។ បន្ថែម 一 នៅចុង បាន ២១។",
+      "និយាយអំពីគ្រួសារ",
+      "គ្រួសារអ្នកមានប៉ុន្មាននាក់?",
+      "ឆ្នាំនេះអ្នកអាយុប៉ុន្មាន?",
+      "ប្អូនស្រីអ្នកអាយុប៉ុន្មានឆ្នាំ?"
+    ]
+  },
+  {
+    "title": "Speaking Chinese",
+    "zh": "我会说汉语",
+    "english": "I can speak Chinese",
+    "rule": "Put 会 before a learned skill. Ask about a method with 怎么 before the verb. Use 很 with an adjective, as in 菜很好吃. No 是 is needed there.",
+    "note": "Keep the final syllable of māma light. In shuō and dú, listen for the difference between a steady pitch and a rise.",
+    "cn": "这个字怎么读？",
+    "py": "Zhège zì zěnme dú?",
+    "en": "How do you read this character?",
+    "km": "តួអក្សរនេះអានយ៉ាងដូចម្ដេច?",
+    "task": "Name something you can do in Chinese and something you cannot do yet.",
+    "sb": "40–47",
+    "wb": "33–40",
+    "cb": "12–13",
+    "deck": [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      192
+    ],
+    "chars": "会说妈菜很好吃做写汉字怎么读",
+    "extra": "话",
+    "id": 6,
+    "scene": {
+      "title": "Chinese study partners",
+      "form": "Subject + 会 + action",
+      "rule": "Use 不会 before the action to say you have not learned how to do it.",
+      "turns": [
+        {
+          "cn": "你会说汉语吗？",
+          "py": "Nǐ huì shuō Hànyǔ ma?",
+          "en": "Can you speak Chinese?",
+          "tiles": [
+            "我",
+            "会",
+            "说",
+            "汉语"
+          ],
+          "reply": "我会说汉语。",
+          "rpy": "Wǒ huì shuō Hànyǔ.",
+          "ren": "I can speak Chinese.",
+          "km": "ខ្ញុំអាចនិយាយភាសាចិនបាន។",
+          "why": "会 sits before 说, the skill you learned.",
+          "voice": "talk6-0-",
+          "partnerKm": "តើអ្នកចេះនិយាយភាសាចិនទេ?",
+          "reasonKm": "ដាក់ 会 មុខ 说 ដើម្បីប្រាប់ថាចេះនិយាយ។"
+        },
+        {
+          "cn": "你会写这个字吗？",
+          "py": "Nǐ huì xiě zhège zì ma?",
+          "en": "Can you write this character?",
+          "tiles": [
+            "我",
+            "不会",
+            "写",
+            "这个",
+            "字"
+          ],
+          "reply": "我不会写这个字。",
+          "rpy": "Wǒ bú huì xiě zhège zì.",
+          "ren": "I can’t write this character.",
+          "km": "ខ្ញុំមិនចេះសរសេរតួអក្សរនេះទេ។",
+          "why": "不会 comes before 写. 这个字 is the object.",
+          "voice": "talk6-1-",
+          "partnerKm": "តើអ្នកចេះសរសេរអក្សរនេះទេ?",
+          "reasonKm": "ដាក់ 不会 មុខ 写 ដើម្បីប្រាប់ថាមិនចេះសរសេរ។"
+        },
+        {
+          "cn": "我会写。",
+          "py": "Wǒ huì xiě.",
+          "en": "I can write it.",
+          "tiles": [
+            "这个",
+            "字",
+            "怎么",
+            "读"
+          ],
+          "reply": "这个字怎么读？",
+          "rpy": "Zhège zì zěnme dú?",
+          "ren": "How do you read this character?",
+          "km": "តើតួអក្សរនេះអានយ៉ាងដូចម្ដេច?",
+          "why": "Place 怎么 before the action 读 to ask how.",
+          "voice": "talk6-2-",
+          "partnerKm": "ខ្ញុំចេះសរសេរ។",
+          "reasonKm": "ដាក់ 怎么 មុខ 读 ដើម្បីសួរពីរបៀបអាន។"
+        }
+      ]
+    },
+    "khmer": [
+      "និយាយភាសាចិន",
+      "ប្រធាន + 会 + សកម្មភាព",
+      "会 នៅមុខកិរិយាសព្ទមានន័យថា «ចេះ»។ បើមិនចេះ ប្រើ 不会។",
+      "ដាក់ 怎么 មុខសកម្មភាពដើម្បីសួរថាធ្វើដូចម្ដេច។ ដាក់ 很 មុខគុណនាម ដូចជា 很好吃 មានន័យថា «ឆ្ងាញ់ណាស់»។",
+      "ព្យាង្គទីពីរនៃ māma ស្រាល។ ស្ដាប់ភាពខុសគ្នារវាង shuō ស្មើខ្ពស់ និង dú ឡើងខ្ពស់។",
+      "រៀនភាសាចិនជាមួយគ្នា",
+      "តើអ្នកចេះនិយាយភាសាចិនទេ?",
+      "តើអ្នកចេះសរសេរអក្សរនេះទេ?",
+      "ខ្ញុំចេះសរសេរ។"
+    ]
+  },
+  {
+    "title": "Dates",
+    "zh": "今天几号",
+    "english": "What’s the date today?",
+    "rule": "Give dates in the order month, day and weekday. Use 号 after the day number and 星期 before the weekday number. Put a destination after 去, then say what you will do there.",
+    "note": "Keep both syllables of xīngqī high. Compare jīntiān, zuótiān and míngtiān, which all end with high, level tiān.",
+    "cn": "今天五月六号，星期三。",
+    "py": "Jīntiān wǔ yuè liù hào, xīngqī sān.",
+    "en": "Today is Wednesday, May 6.",
+    "km": "ថ្ងៃនេះជាថ្ងៃពុធ ទី៦ ខែឧសភា។",
+    "task": "Give today’s date, then describe where you will go tomorrow.",
+    "sb": "48–55",
+    "wb": "41–48",
+    "cb": "14–15",
+    "deck": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      193
+    ],
+    "chars": "请问今天号月星期昨明去学校看书",
+    "extra": "",
+    "id": 7,
+    "scene": {
+      "title": "Making plans",
+      "form": "Subject + time + 去 + place + action",
+      "rule": "Say the destination right after 去. Then tell your listener what you plan to do there.",
+      "turns": [
+        {
+          "cn": "今天几号？",
+          "py": "Jīntiān jǐ hào?",
+          "en": "What’s today’s date?",
+          "tiles": [
+            "今天",
+            "五",
+            "月",
+            "六",
+            "号"
+          ],
+          "reply": "今天五月六号。",
+          "rpy": "Jīntiān wǔ yuè liù hào.",
+          "ren": "Today is May 6.",
+          "km": "ថ្ងៃនេះជាថ្ងៃទី៦ ខែឧសភា។",
+          "why": "The month comes first. 号 follows the day.",
+          "voice": "talk7-0-",
+          "partnerKm": "ថ្ងៃនេះជាថ្ងៃទីប៉ុន្មាន?",
+          "reasonKm": "ដាក់ខែមុនថ្ងៃ។ ដាក់ 号 ក្រោយលេខថ្ងៃ។"
+        },
+        {
+          "cn": "今天星期几？",
+          "py": "Jīntiān xīngqī jǐ?",
+          "en": "What day of the week is it?",
+          "tiles": [
+            "今天",
+            "星期",
+            "三"
+          ],
+          "reply": "今天星期三。",
+          "rpy": "Jīntiān xīngqī sān.",
+          "ren": "Today is Wednesday.",
+          "km": "ថ្ងៃនេះជាថ្ងៃពុធ។",
+          "why": "Wednesday is the third weekday, 星期三.",
+          "voice": "talk7-1-",
+          "partnerKm": "ថ្ងៃនេះជាថ្ងៃអ្វី?",
+          "reasonKm": "星期三 គឺថ្ងៃពុធ។"
+        },
+        {
+          "cn": "明天你去哪儿？",
+          "py": "Míngtiān nǐ qù nǎr?",
+          "en": "Where are you going tomorrow?",
+          "tiles": [
+            "我",
+            "明天",
+            "去",
+            "学校",
+            "看书"
+          ],
+          "reply": "我明天去学校看书。",
+          "rpy": "Wǒ míngtiān qù xuéxiào kàn shū.",
+          "ren": "I’m going to school to read tomorrow.",
+          "km": "ថ្ងៃស្អែកខ្ញុំទៅសាលាដើម្បីអានសៀវភៅ។",
+          "why": "In this pattern, start with 我. Say when, where and then what you will do.",
+          "voice": "talk7-2-",
+          "partnerKm": "ស្អែកអ្នកទៅណា?",
+          "reasonKm": "ប្រាប់ពេលវេលា ទីកន្លែង និងសកម្មភាពតាមលំដាប់។"
+        }
+      ]
+    },
+    "khmer": [
+      "កាលបរិច្ឆេទ",
+      "ប្រធាន + ពេលវេលា + 去 + ទីកន្លែង + សកម្មភាព",
+      "ក្រោយ 去 ប្រាប់ថាទៅណា បន្ទាប់មកប្រាប់ថាទៅធ្វើអ្វី។",
+      "ខ្មែរថា «ថ្ងៃទី៦ ខែ៥»។ ចិនដាក់ខែមុនថ្ងៃ គឺ 五月六号។ ដាក់ 星期 មុខលេខសម្រាប់ថ្ងៃក្នុងសប្ដាហ៍។",
+      "ក្នុងពាក្យ xīngqī ព្យាង្គទាំងពីរមានសំឡេងខ្ពស់ស្មើ។",
+      "រៀបចំគម្រោង",
+      "ថ្ងៃនេះជាថ្ងៃទីប៉ុន្មាន?",
+      "ថ្ងៃនេះជាថ្ងៃអ្វី?",
+      "ស្អែកអ្នកទៅណា?"
+    ]
+  },
+  {
+    "title": "Tea & shopping",
+    "zh": "我想喝茶",
+    "english": "I’d like some tea",
+    "rule": "Use 想 before an action you want to do. Ask a price with 多少钱. Use 个 to count everyday objects and 块 for yuan in conversation.",
+    "note": "In duōshao the second syllable is light. Contrast the low dip of mǎi with the quick fall of kuài.",
+    "cn": "这个杯子多少钱？",
+    "py": "Zhège bēizi duōshao qián?",
+    "en": "How much is this cup?",
+    "km": "កែវនេះតម្លៃប៉ុន្មាន?",
+    "task": "Order a drink and ask the price of a cup. Answer with a price in yuan.",
+    "sb": "56–63",
+    "wb": "49–56",
+    "cb": "16–17",
+    "deck": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      194
+    ],
+    "chars": "想喝茶吃米饭下午商店买个杯子这多少钱块那",
+    "extra": "元",
+    "id": 8,
+    "scene": {
+      "title": "At a tea shop",
+      "form": "Subject + 想 + verb + object",
+      "rule": "Use 想 before the action you want to do. To ask a price, put 多少钱 after the item.",
+      "turns": [
+        {
+          "cn": "您想喝什么？",
+          "py": "Nín xiǎng hē shénme?",
+          "en": "What would you like to drink?",
+          "tiles": [
+            "我",
+            "想",
+            "喝",
+            "茶"
+          ],
+          "reply": "我想喝茶。",
+          "rpy": "Wǒ xiǎng hē chá.",
+          "ren": "I’d like some tea.",
+          "km": "ខ្ញុំចង់ផឹកតែ។",
+          "why": "Put 想 before 喝 and the drink after it.",
+          "voice": "talk8-0-",
+          "partnerKm": "តើលោកចង់ពិសាអ្វី?",
+          "reasonKm": "ដាក់ 想 មុខ 喝 ហើយដាក់ភេសជ្ជៈនៅខាងក្រោយ។"
+        },
+        {
+          "cn": "还想买什么？",
+          "py": "Hái xiǎng mǎi shénme?",
+          "en": "What else would you like to buy?",
+          "tiles": [
+            "我",
+            "想",
+            "买",
+            "一个",
+            "杯子"
+          ],
+          "reply": "我想买一个杯子。",
+          "rpy": "Wǒ xiǎng mǎi yíge bēizi.",
+          "ren": "I’d like to buy a cup.",
+          "km": "ខ្ញុំចង់ទិញកែវមួយ។",
+          "why": "一个 comes before 杯子. 买 means to buy.",
+          "voice": "talk8-1-",
+          "partnerKm": "តើចង់ទិញអ្វីទៀត?",
+          "reasonKm": "ដាក់ 一个 មុខ 杯子។ 买 មានន័យថាទិញ។"
+        },
+        {
+          "cn": "这个杯子怎么样？",
+          "py": "Zhège bēizi zěnmeyàng?",
+          "en": "How about this cup?",
+          "tiles": [
+            "这个",
+            "杯子",
+            "多少",
+            "钱"
+          ],
+          "reply": "这个杯子多少钱？",
+          "rpy": "Zhège bēizi duōshao qián?",
+          "ren": "How much is this cup?",
+          "km": "កែវនេះតម្លៃប៉ុន្មាន?",
+          "why": "Begin with the item, then ask 多少钱.",
+          "voice": "talk8-2-",
+          "partnerKm": "ចុះកែវនេះវិញយ៉ាងម៉េចដែរ?",
+          "reasonKm": "ប្រាប់ឈ្មោះទំនិញមុន រួចសួរថា 多少钱។"
+        }
+      ]
+    },
+    "khmer": [
+      "តែ និងការទិញឥវ៉ាន់",
+      "ប្រធាន + 想 + កិរិយាសព្ទ + កម្មបទ",
+      "想 នៅមុខសកម្មភាពមានន័យថា «ចង់»។ ឧទាហរណ៍ 想喝茶 មានន័យថា «ចង់ផឹកតែ»។",
+      "ដាក់ឈ្មោះទំនិញមុន 多少钱 ដើម្បីសួរតម្លៃ។ ប្រើ 个 រាប់វត្ថុទូទៅ និង 块 ពេលនិយាយពីតម្លៃជាយ័ន។",
+      "អាន shao ក្នុង duōshao ឱ្យស្រាល។ សំឡេង mǎi ចុះទាប រីឯ kuài ធ្លាក់លឿន។",
+      "នៅហាងតែ",
+      "តើលោកចង់ពិសាអ្វី?",
+      "តើចង់ទិញអ្វីទៀត?",
+      "ចុះកែវនេះវិញយ៉ាងម៉េចដែរ?"
+    ]
+  },
+  {
+    "title": "At work",
+    "zh": "你儿子在哪儿工作",
+    "english": "Where does your son work?",
+    "rule": "Use 在 with a place to say where someone is. Put the location before an action, as in 在医院工作. Replace the location with 哪儿 to ask where.",
+    "note": "The r ending in nǎr and nàr belongs to the preceding vowel. The tone changes the meaning from “where” to “there.”",
+    "cn": "我爸爸在医院工作。",
+    "py": "Wǒ bàba zài yīyuàn gōngzuò.",
+    "en": "My father works at a hospital.",
+    "km": "ឪពុកខ្ញុំធ្វើការនៅមន្ទីរពេទ្យ។",
+    "task": "Ask where a friend works, then describe where a pet is using 下面.",
+    "sb": "64–71",
+    "wb": "57–64",
+    "cb": "18–20",
+    "deck": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      195
+    ],
+    "chars": "小猫在那儿狗椅子下面哪工作医院生爸",
+    "extra": "只",
+    "id": 9,
+    "scene": {
+      "title": "Your father’s job",
+      "form": "Subject + 在 + place + verb",
+      "rule": "Place 在 and the location together before the action. If you only want to say where someone is, stop after the place.",
+      "turns": [
+        {
+          "cn": "你爸爸在哪儿工作？",
+          "py": "Nǐ bàba zài nǎr gōngzuò?",
+          "en": "Where does your dad work?",
+          "tiles": [
+            "我爸爸",
+            "在",
+            "医院",
+            "工作"
+          ],
+          "reply": "我爸爸在医院工作。",
+          "rpy": "Wǒ bàba zài yīyuàn gōngzuò.",
+          "ren": "My dad works at a hospital.",
+          "km": "ឪពុកខ្ញុំធ្វើការនៅមន្ទីរពេទ្យ។",
+          "why": "在医院 comes before 工作.",
+          "voice": "talk9-0-",
+          "partnerKm": "ឪពុកអ្នកធ្វើការនៅឯណា?",
+          "reasonKm": "ដាក់ 在医院 មុន 工作។"
+        },
+        {
+          "cn": "他是医生吗？",
+          "py": "Tā shì yīshēng ma?",
+          "en": "Is he a doctor?",
+          "tiles": [
+            "他",
+            "是",
+            "医生"
+          ],
+          "reply": "他是医生。",
+          "rpy": "Tā shì yīshēng.",
+          "ren": "He’s a doctor.",
+          "km": "គាត់ជាគ្រូពេទ្យ។",
+          "why": "Use 是 to give a profession.",
+          "voice": "talk9-1-",
+          "partnerKm": "តើគាត់ជាគ្រូពេទ្យមែនទេ?",
+          "reasonKm": "ប្រើ 是 ដើម្បីប្រាប់មុខរបរ។"
+        },
+        {
+          "cn": "他现在在哪儿？",
+          "py": "Tā xiànzài zài nǎr?",
+          "en": "Where is he now?",
+          "tiles": [
+            "他",
+            "现在",
+            "在",
+            "家"
+          ],
+          "reply": "他现在在家。",
+          "rpy": "Tā xiànzài zài jiā.",
+          "ren": "He’s at home now.",
+          "km": "ឥឡូវនេះគាត់នៅផ្ទះ។",
+          "why": "Use the order person, time, 在, place.",
+          "voice": "talk9-2-",
+          "partnerKm": "ឥឡូវនេះគាត់នៅឯណា?",
+          "reasonKm": "ប្រាប់មនុស្ស ពេលវេលា រួចដាក់ 在 មុខទីកន្លែង។"
+        }
+      ]
+    },
+    "khmer": [
+      "កន្លែងធ្វើការ",
+      "ប្រធាន + 在 + ទីកន្លែង + សកម្មភាព",
+      "ខ្មែរថា «ធ្វើការនៅមន្ទីរពេទ្យ»។ ចិនដាក់ទីកន្លែងមុនសកម្មភាព គឺ 在医院工作។",
+      "បើគ្រាន់តែប្រាប់ថានៅឯណា អាចបញ្ចប់ត្រឹមទីកន្លែង។ បើសួរថានៅឯណា ជំនួសទីកន្លែងដោយ 哪儿។",
+      "nǎr មានន័យថា «នៅឯណា» ចំណែក nàr មានន័យថា «នៅទីនោះ»។ អាន r ជាប់នឹងស្រៈ។",
+      "ការងាររបស់ឪពុក",
+      "ឪពុកអ្នកធ្វើការនៅឯណា?",
+      "តើគាត់ជាគ្រូពេទ្យមែនទេ?",
+      "ឥឡូវនេះគាត់នៅឯណា?"
+    ]
+  },
+  {
+    "title": "Taking a seat",
+    "zh": "我能坐这儿吗",
+    "english": "Can I sit here?",
+    "rule": "Start with the place and add 有 to say what is there. Use 没有 for absence. Put 能 before an action and 吗 at the end to ask permission. 和 joins nouns.",
+    "note": "Keep zi light in zhuōzi. Read zhèr as one syllable with an r ending.",
+    "cn": "桌子上有一本书。",
+    "py": "Zhuōzi shang yǒu yì běn shū.",
+    "en": "There’s a book on the table.",
+    "km": "នៅលើតុមានសៀវភៅមួយក្បាល។",
+    "task": "Ask to sit down, then name two things on a table using 和.",
+    "sb": "72–81",
+    "wb": "65–72",
+    "cb": "21–22",
+    "deck": [
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      196
+    ],
+    "chars": "桌子上电脑和本里前面后这儿没有能坐",
+    "extra": "王方谢朋",
+    "id": 10,
+    "scene": {
+      "title": "Finding a seat",
+      "form": "Place + 有 + noun",
+      "rule": "Put the place first when describing what is there. For an empty space, use 没有.",
+      "turns": [
+        {
+          "cn": "这儿有人吗？",
+          "py": "Zhèr yǒu rén ma?",
+          "en": "Is anyone sitting here?",
+          "tiles": [
+            "这儿",
+            "没有",
+            "人"
+          ],
+          "reply": "这儿没有人。",
+          "rpy": "Zhèr méiyǒu rén.",
+          "ren": "Nobody is here.",
+          "km": "ទីនេះគ្មានមនុស្សទេ។",
+          "why": "Use 没有 for absence. 人 comes after it.",
+          "voice": "talk10-0-",
+          "partnerKm": "តើមានអ្នកអង្គុយទីនេះទេ?",
+          "reasonKm": "ដាក់ 没有 មុន 人 ដើម្បីប្រាប់ថាគ្មានមនុស្ស។"
+        },
+        {
+          "cn": "我能坐这儿吗？",
+          "py": "Wǒ néng zuò zhèr ma?",
+          "en": "Can I sit here?",
+          "tiles": [
+            "请",
+            "坐"
+          ],
+          "reply": "请坐。",
+          "rpy": "Qǐng zuò.",
+          "ren": "Please sit down.",
+          "km": "សូមអង្គុយ។",
+          "why": "Put 请 before the action to invite someone politely.",
+          "voice": "talk10-1-",
+          "partnerKm": "តើខ្ញុំអាចអង្គុយទីនេះបានទេ?",
+          "reasonKm": "ប្រើ 请 មុខកិរិយាសព្ទដើម្បីអញ្ជើញដោយសុភាព។"
+        },
+        {
+          "cn": "桌子上有什么？",
+          "py": "Zhuōzi shang yǒu shénme?",
+          "en": "What’s on the table?",
+          "tiles": [
+            "桌子",
+            "上",
+            "有",
+            "书",
+            "和",
+            "杯子"
+          ],
+          "reply": "桌子上有书和杯子。",
+          "rpy": "Zhuōzi shang yǒu shū hé bēizi.",
+          "ren": "There are books and cups on the table.",
+          "km": "នៅលើតុមានសៀវភៅនិងកែវ។",
+          "why": "上 follows 桌子. 和 joins the two things you see.",
+          "voice": "talk10-2-",
+          "partnerKm": "នៅលើតុមានអ្វីខ្លះ?",
+          "reasonKm": "ដាក់ 上 ក្រោយ 桌子។ ប្រើ 和 ភ្ជាប់វត្ថុពីរ។"
+        }
+      ]
+    },
+    "khmer": [
+      "សុំអង្គុយ",
+      "ទីកន្លែង + 有 + នាម",
+      "ដាក់ទីកន្លែងមុន 有 រួចប្រាប់ថាមានអ្វី។ ប្រើ 没有 បើគ្មាន។",
+      "សុំការអនុញ្ញាតដោយប្រើ 能 នៅមុខសកម្មភាព និង 吗 នៅចុងប្រយោគ។ 和 មានន័យថា «និង» សម្រាប់ភ្ជាប់នាមពីរ។",
+      "អាន zi ក្នុង zhuōzi ឱ្យស្រាល។ អាន zhèr ជាព្យាង្គតែមួយ។",
+      "រកកន្លែងអង្គុយ",
+      "តើមានអ្នកអង្គុយទីនេះទេ?",
+      "តើខ្ញុំអាចអង្គុយទីនេះបានទេ?",
+      "នៅលើតុមានអ្វីខ្លះ?"
+    ]
+  },
+  {
+    "title": "Telling time",
+    "zh": "现在几点",
+    "english": "What time is it now?",
+    "rule": "Give the hour before 点 and clock minutes before 分. Put the time before the action. To say “before eight,” add 前 after 八点.",
+    "note": "Diǎn dips and fēn stays high. In shíhou the last syllable is light.",
+    "cn": "我们中午十二点吃饭。",
+    "py": "Wǒmen zhōngwǔ shí’èr diǎn chī fàn.",
+    "en": "We eat at twelve noon.",
+    "km": "យើងញ៉ាំបាយនៅម៉ោងដប់ពីរថ្ងៃត្រង់។",
+    "task": "Ask the time, then tell a friend what time you go home.",
+    "sb": "82–89",
+    "wb": "73–80",
+    "cb": "23–24",
+    "deck": [
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      197
+    ],
+    "chars": "现在点分中午吃饭时候回我们电影住前",
+    "extra": "北京什么",
+    "id": 11,
+    "scene": {
+      "title": "Lunch plans",
+      "form": "Subject + time + action",
+      "rule": "Say the hour first with 点, then the number of minutes with 分.",
+      "turns": [
+        {
+          "cn": "现在几点？",
+          "py": "Xiànzài jǐ diǎn?",
+          "en": "What time is it now?",
+          "tiles": [
+            "现在",
+            "十一",
+            "点",
+            "十",
+            "分"
+          ],
+          "reply": "现在十一点十分。",
+          "rpy": "Xiànzài shíyī diǎn shí fēn.",
+          "ren": "It’s 11:10 now.",
+          "km": "ឥឡូវនេះម៉ោង១១ និង១០នាទី។",
+          "why": "Put 点 after the hour and 分 after the minutes.",
+          "voice": "talk11-0-",
+          "partnerKm": "ឥឡូវនេះម៉ោងប៉ុន្មាន?",
+          "reasonKm": "ដាក់ 点 ក្រោយម៉ោង និង 分 ក្រោយនាទី។"
+        },
+        {
+          "cn": "我们几点吃饭？",
+          "py": "Wǒmen jǐ diǎn chī fàn?",
+          "en": "When are we eating?",
+          "tiles": [
+            "我们",
+            "十二",
+            "点",
+            "吃饭"
+          ],
+          "reply": "我们十二点吃饭。",
+          "rpy": "Wǒmen shíèr diǎn chī fàn.",
+          "ren": "We eat at twelve.",
+          "km": "យើងញ៉ាំបាយម៉ោងដប់ពីរ។",
+          "why": "Start with 我们 and put 十二点 before 吃饭.",
+          "voice": "talk11-1-",
+          "partnerKm": "យើងញ៉ាំបាយម៉ោងប៉ុន្មាន?",
+          "reasonKm": "ដាក់ 十二点 មុន 吃饭។"
+        },
+        {
+          "cn": "你几点回家？",
+          "py": "Nǐ jǐ diǎn huí jiā?",
+          "en": "When are you going home?",
+          "tiles": [
+            "我",
+            "五",
+            "点",
+            "前",
+            "回家"
+          ],
+          "reply": "我五点前回家。",
+          "rpy": "Wǒ wǔ diǎn qián huí jiā.",
+          "ren": "I’ll go home before five.",
+          "km": "ខ្ញុំត្រឡប់ទៅផ្ទះមុនម៉ោងប្រាំ។",
+          "why": "前 follows the time. 五点前 means “before five.”",
+          "voice": "talk11-2-",
+          "partnerKm": "អ្នកត្រឡប់ទៅផ្ទះម៉ោងប៉ុន្មាន?",
+          "reasonKm": "ដាក់ 前 ក្រោយម៉ោង។ 五点前 គឺមុនម៉ោងប្រាំ។"
+        }
+      ]
+    },
+    "khmer": [
+      "ប្រាប់ម៉ោង",
+      "ប្រធាន + ពេលវេលា + សកម្មភាព",
+      "ដាក់ចំនួនម៉ោងមុន 点 និងចំនួននាទីមុន 分។ ដាក់ម៉ោងមុនសកម្មភាព។",
+      "ខ្មែរថា «មុនម៉ោងប្រាំ» តែចិនដាក់ 前 ក្រោយម៉ោង គឺ 五点前។",
+      "diǎn ចុះទាប ហើយ fēn ខ្ពស់ស្មើ។ ក្នុង shíhou អាន hou ស្រាល។",
+      "គម្រោងអាហារថ្ងៃត្រង់",
+      "ឥឡូវនេះម៉ោងប៉ុន្មាន?",
+      "យើងញ៉ាំបាយម៉ោងប៉ុន្មាន?",
+      "អ្នកត្រឡប់ទៅផ្ទះម៉ោងប៉ុន្មាន?"
+    ]
+  },
+  {
+    "title": "Weather",
+    "zh": "明天天气怎么样",
+    "english": "What will the weather be like tomorrow?",
+    "rule": "Use 怎么样 to ask for a description. Put 太 before an adjective and 了 at the end for emphasis. 会 before a weather event can express a prediction.",
+    "note": "Both syllables of shuǐguǒ have third-tone marks. Say the first with a rising tone, as in shuíguǒ.",
+    "cn": "明天会下雨吗？",
+    "py": "Míngtiān huì xià yǔ ma?",
+    "en": "Will it rain tomorrow?",
+    "km": "តើថ្ងៃស្អែកនឹងមានភ្លៀងធ្លាក់ទេ?",
+    "task": "Describe the weather today and make a prediction for tomorrow.",
+    "sb": "90–97",
+    "wb": "81–89",
+    "cb": "25–27",
+    "deck": [
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "chars": "天气怎么样太了热冷下雨小姐来身体爱些水果",
+    "extra": "",
+    "id": 12,
+    "scene": {
+      "title": "Tomorrow’s weather",
+      "form": "太 + adjective + 了",
+      "rule": "Wrap an adjective with 太 and 了 to express a strong feeling, such as “too hot!”",
+      "turns": [
+        {
+          "cn": "今天天气怎么样？",
+          "py": "Jīntiān tiānqì zěnmeyàng?",
+          "en": "What’s the weather like today?",
+          "tiles": [
+            "今天",
+            "太",
+            "热",
+            "了"
+          ],
+          "reply": "今天太热了！",
+          "rpy": "Jīntiān tài rè le!",
+          "ren": "It’s too hot today!",
+          "km": "ថ្ងៃនេះក្តៅពេកហើយ!",
+          "why": "Use 太 before 热 and close the expression with 了.",
+          "voice": "talk12-0-",
+          "partnerKm": "ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េចដែរ?",
+          "reasonKm": "ដាក់ 太 មុខ 热 និង 了 នៅចុងប្រយោគ។"
+        },
+        {
+          "cn": "明天会下雨吗？",
+          "py": "Míngtiān huì xià yǔ ma?",
+          "en": "Will it rain tomorrow?",
+          "tiles": [
+            "明天",
+            "会",
+            "下雨"
+          ],
+          "reply": "明天会下雨。",
+          "rpy": "Míngtiān huì xià yǔ.",
+          "ren": "It will rain tomorrow.",
+          "km": "ថ្ងៃស្អែកនឹងមានភ្លៀងធ្លាក់។",
+          "why": "会 before 下雨 makes a prediction.",
+          "voice": "talk12-1-",
+          "partnerKm": "តើស្អែកនឹងមានភ្លៀងធ្លាក់ទេ?",
+          "reasonKm": "ដាក់ 会 មុន 下雨 ដើម្បីព្យាករណ៍។"
+        },
+        {
+          "cn": "你想喝水吗？",
+          "py": "Nǐ xiǎng hē shuǐ ma?",
+          "en": "Would you like some water?",
+          "tiles": [
+            "我",
+            "想",
+            "喝",
+            "水"
+          ],
+          "reply": "我想喝水。",
+          "rpy": "Wǒ xiǎng hē shuǐ.",
+          "ren": "I’d like some water.",
+          "km": "ខ្ញុំចង់ផឹកទឹក។",
+          "why": "Use 想 to express a wish, then 喝水 for the action.",
+          "voice": "talk12-2-",
+          "partnerKm": "អ្នកចង់ផឹកទឹកទេ?",
+          "reasonKm": "想 បង្ហាញបំណង ចំណែក 喝水 ជាសកម្មភាព។"
+        }
+      ]
+    },
+    "khmer": [
+      "អាកាសធាតុ",
+      "太 + គុណនាម + 了",
+      "ខ្មែរថា «ក្តៅពេក»។ ចិនដាក់ 太 មុន 热 ហើយបញ្ចប់ដោយ 了។",
+      "សួរស្ថានភាពដោយប្រើ 怎么样។ ប្រើ 会 មុនព្រឹត្តិការណ៍ដើម្បីព្យាករណ៍ ឧទាហរណ៍ 会下雨 មានន័យថា «នឹងមានភ្លៀង»។",
+      "សរសេរ shuǐguǒ តែនិយាយថា shuíguǒ ព្រោះមានសំឡេងទីបីពីរជាប់គ្នា។",
+      "អាកាសធាតុថ្ងៃស្អែក",
+      "ថ្ងៃនេះអាកាសធាតុយ៉ាងម៉េចដែរ?",
+      "តើស្អែកនឹងមានភ្លៀងធ្លាក់ទេ?",
+      "អ្នកចង់ផឹកទឹកទេ?"
+    ]
+  },
+  {
+    "title": "On the phone",
+    "zh": "他在学做中国菜呢",
+    "english": "He is learning to cook Chinese food",
+    "rule": "Put 在 before a verb to show an activity in progress. You can end with 呢. Put 给 before the person you call. End a suggestion with 吧.",
+    "note": "In phone numbers, read each digit separately. One is often read as yāo to distinguish it from seven, qī.",
+    "cn": "她在给妈妈打电话。",
+    "py": "Tā zài gěi māma dǎ diànhuà.",
+    "en": "She is calling her mother.",
+    "km": "នាងកំពុងទូរស័ព្ទទៅម្ដាយរបស់នាង។",
+    "task": "Pretend to answer a call. Tell your friend what you are doing now.",
+    "sb": "98–103",
+    "wb": "90–98",
+    "cb": "28–29",
+    "deck": [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      198
+    ],
+    "chars": "喂也学习上午睡觉电视喜欢给打话吧",
+    "extra": "大卫幺",
+    "id": 13,
+    "scene": {
+      "title": "A phone call",
+      "form": "Subject + 在 + action + 呢",
+      "rule": "在 before a verb describes something happening now. 呢 at the end is optional.",
+      "turns": [
+        {
+          "cn": "喂，你在做什么呢？",
+          "py": "Wèi, nǐ zài zuò shénme ne?",
+          "en": "Hello, what are you doing?",
+          "tiles": [
+            "我",
+            "在",
+            "看书",
+            "呢"
+          ],
+          "reply": "我在看书呢。",
+          "rpy": "Wǒ zài kàn shū ne.",
+          "ren": "I’m reading right now.",
+          "km": "ខ្ញុំកំពុងអានសៀវភៅ។",
+          "why": "在 before 看书 tells us that the reading is in progress.",
+          "voice": "talk13-0-",
+          "partnerKm": "អាឡូ! អ្នកកំពុងធ្វើអ្វី?",
+          "reasonKm": "ដាក់ 在 មុន 看书 ដើម្បីបង្ហាញថាកំពុងអាន។"
+        },
+        {
+          "cn": "你妈妈呢？",
+          "py": "Nǐ māma ne?",
+          "en": "What about your mother?",
+          "tiles": [
+            "她",
+            "在",
+            "学",
+            "做",
+            "中国菜"
+          ],
+          "reply": "她在学做中国菜。",
+          "rpy": "Tā zài xué zuò Zhōngguó cài.",
+          "ren": "She’s learning to cook Chinese food.",
+          "km": "គាត់កំពុងរៀនធ្វើម្ហូបចិន។",
+          "why": "在 marks the ongoing action. 学做 means to learn to make.",
+          "voice": "talk13-1-",
+          "partnerKm": "ចុះម្ដាយអ្នកវិញ?",
+          "reasonKm": "在 បង្ហាញសកម្មភាពកំពុងកើតឡើង។ 学做 គឺរៀនធ្វើ។"
+        },
+        {
+          "cn": "我什么时候给你打电话？",
+          "py": "Wǒ shénme shíhou gěi nǐ dǎ diànhuà?",
+          "en": "When should I call you?",
+          "tiles": [
+            "你",
+            "晚上",
+            "给我",
+            "打电话",
+            "吧"
+          ],
+          "reply": "你晚上给我打电话吧。",
+          "rpy": "Nǐ wǎnshang gěi wǒ dǎ diànhuà ba.",
+          "ren": "Call me this evening.",
+          "km": "ទូរស័ព្ទមកខ្ញុំល្ងាចនេះចុះ។",
+          "why": "Place the recipient after 给. 吧 softens the suggestion.",
+          "voice": "talk13-2-",
+          "partnerKm": "តើខ្ញុំគួរទូរស័ព្ទទៅអ្នកពេលណា?",
+          "reasonKm": "ដាក់អ្នកទទួលក្រោយ 给។ 吧 ធ្វើឱ្យសំណើសុភាពជាងមុន។"
+        }
+      ]
+    },
+    "khmer": [
+      "និយាយទូរស័ព្ទ",
+      "ប្រធាន + 在 + សកម្មភាព + 呢",
+      "ដាក់ 在 នៅមុខសកម្មភាពដែលកំពុងធ្វើ។ អាចបន្ថែម 呢 នៅចុងប្រយោគ។",
+      "ដាក់ 给 មុខឈ្មោះអ្នកដែលយើងទូរស័ព្ទទៅ។ ដាក់ 吧 នៅចុងប្រយោគដើម្បីស្នើដោយសុភាព។",
+      "អានលេខទូរស័ព្ទម្ដងមួយខ្ទង់។ គេអាចអានលេខ ១ ថា yāo ដើម្បីកុំឱ្យច្រឡំនឹង qī។",
+      "ការហៅទូរស័ព្ទ",
+      "អាឡូ! អ្នកកំពុងធ្វើអ្វី?",
+      "ចុះម្ដាយអ្នកវិញ?",
+      "តើខ្ញុំគួរទូរស័ព្ទទៅអ្នកពេលណា?"
+    ]
+  },
+  {
+    "title": "Shopping",
+    "zh": "她买了不少衣服",
+    "english": "She bought quite a few clothes",
+    "rule": "Use 了 after a verb to report a completed action. Put a duration before 后 for “later.” 都 comes before the predicate and refers to everyone or everything in the group.",
+    "note": "Keep the second syllable light in dōngxi, yīfu and piàoliang. In yìdiǎnr, merge the r sound into the final syllable.",
+    "cn": "这些衣服都很漂亮。",
+    "py": "Zhèxiē yīfu dōu hěn piàoliang.",
+    "en": "These clothes are all beautiful.",
+    "km": "សម្លៀកបំពាក់ទាំងនេះស្អាតទាំងអស់។",
+    "task": "Say what you bought. Explain that you will be back in ten minutes.",
+    "sb": "104–111",
+    "wb": "99–106",
+    "cb": "30–32",
+    "deck": [
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "chars": "东西一点儿苹果看见先生开车回来分钟后衣服漂亮啊不少这些都",
+    "extra": "张",
+    "id": 14,
+    "scene": {
+      "title": "After shopping",
+      "form": "Subject + verb + 了 + object",
+      "rule": "When reporting a completed purchase, put 了 directly after 买 and give the quantity before the item.",
+      "turns": [
+        {
+          "cn": "你买了什么？",
+          "py": "Nǐ mǎi le shénme?",
+          "en": "What did you buy?",
+          "tiles": [
+            "我",
+            "买",
+            "了",
+            "三",
+            "件",
+            "衣服"
+          ],
+          "reply": "我买了三件衣服。",
+          "rpy": "Wǒ mǎi le sān jiàn yīfu.",
+          "ren": "I bought three items of clothing.",
+          "km": "ខ្ញុំបានទិញសម្លៀកបំពាក់បីឈុត។",
+          "why": "了 marks the completed purchase. 件 counts items of clothing.",
+          "voice": "talk14-0-",
+          "partnerKm": "អ្នកបានទិញអ្វីខ្លះ?",
+          "reasonKm": "了 បង្ហាញថាបានទិញរួច។ 件 ប្រើសម្រាប់រាប់សម្លៀកបំពាក់។"
+        },
+        {
+          "cn": "这些衣服怎么样？",
+          "py": "Zhèxiē yīfu zěnmeyàng?",
+          "en": "How are these clothes?",
+          "tiles": [
+            "这些",
+            "衣服",
+            "都",
+            "很",
+            "漂亮"
+          ],
+          "reply": "这些衣服都很漂亮。",
+          "rpy": "Zhèxiē yīfu dōu hěn piàoliang.",
+          "ren": "These clothes are all beautiful.",
+          "km": "សម្លៀកបំពាក់ទាំងនេះស្អាតទាំងអស់។",
+          "why": "Put 都 after the group and before 很漂亮.",
+          "voice": "talk14-1-",
+          "partnerKm": "សម្លៀកបំពាក់ទាំងនេះយ៉ាងម៉េចដែរ?",
+          "reasonKm": "ដាក់ 都 ក្រោយក្រុមវត្ថុ និងមុន 很漂亮។"
+        },
+        {
+          "cn": "你什么时候回来？",
+          "py": "Nǐ shénme shíhou huílái?",
+          "en": "When will you be back?",
+          "tiles": [
+            "我",
+            "十",
+            "分钟",
+            "后",
+            "回来"
+          ],
+          "reply": "我十分钟后回来。",
+          "rpy": "Wǒ shí fēnzhōng hòu huílái.",
+          "ren": "I’ll be back in ten minutes.",
+          "km": "ខ្ញុំនឹងត្រឡប់មកវិញនៅដប់នាទីទៀត។",
+          "why": "Place 后 after the duration 十分钟.",
+          "voice": "talk14-2-",
+          "partnerKm": "អ្នកនឹងត្រឡប់មកវិញពេលណា?",
+          "reasonKm": "ដាក់ 后 ក្រោយរយៈពេល 十分钟។"
+        }
+      ]
+    },
+    "khmer": [
+      "ទិញទំនិញ",
+      "ប្រធាន + កិរិយាសព្ទ + 了 + កម្មបទ",
+      "ដាក់ 了 ក្រោយ 买 ដើម្បីបញ្ជាក់ថាបានទិញរួចហើយ។ ដាក់ចំនួនមុខទំនិញ។",
+      "ដាក់ 后 ក្រោយរយៈពេល ដើម្បីប្រាប់ថា «ក្រោយ»។ ដាក់ 都 ក្រោយក្រុមមនុស្សឬវត្ថុ ដើម្បីសំដៅលើទាំងអស់។",
+      "ព្យាង្គចុងក្រោយនៃ dōngxi, yīfu និង piàoliang ស្រាល។",
+      "ក្រោយទិញទំនិញ",
+      "អ្នកបានទិញអ្វីខ្លះ?",
+      "សម្លៀកបំពាក់ទាំងនេះយ៉ាងម៉េចដែរ?",
+      "អ្នកនឹងត្រឡប់មកវិញពេលណា?"
+    ]
+  },
+  {
+    "title": "Travel",
+    "zh": "我是坐飞机来的",
+    "english": "I came by plane",
+    "rule": "To highlight how, where or when a known event happened, put 是 before the detail and 的 at the end. In dates, say the year first and read its digits individually.",
+    "note": "Both syllables in fēijī are high and level. Yī changes to yì before the third tone in yìqǐ.",
+    "cn": "我们是在大学认识的。",
+    "py": "Wǒmen shì zài dàxué rènshi de.",
+    "en": "We met at university.",
+    "km": "យើងបានស្គាល់គ្នានៅសាកលវិទ្យាល័យ។",
+    "task": "Explain how you came here, then say where you first met a friend.",
+    "sb": "112–119",
+    "wb": "107–114",
+    "cb": "33–34",
+    "deck": [
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      199
+    ],
+    "chars": "认识年大学饭店出租车一起高兴听飞机",
+    "extra": "火站",
+    "id": 15,
+    "scene": {
+      "title": "Arriving in Beijing",
+      "form": "Subject + 是 + detail + verb + 的",
+      "rule": "Use this pattern when the listener already knows the event happened and you want to highlight one detail.",
+      "turns": [
+        {
+          "cn": "你是怎么来的？",
+          "py": "Nǐ shì zěnme lái de?",
+          "en": "How did you get here?",
+          "tiles": [
+            "我",
+            "是",
+            "坐飞机",
+            "来",
+            "的"
+          ],
+          "reply": "我是坐飞机来的。",
+          "rpy": "Wǒ shì zuò fēijī lái de.",
+          "ren": "I came by plane.",
+          "km": "ខ្ញុំបានមកតាមយន្តហោះ។",
+          "why": "Put the method 坐飞机 after 是. End with 的.",
+          "voice": "talk15-0-",
+          "partnerKm": "អ្នកមកទីនេះតាមអ្វី?",
+          "reasonKm": "ដាក់មធ្យោបាយ 坐飞机 ក្រោយ 是 ហើយបញ្ចប់ដោយ 的។"
+        },
+        {
+          "cn": "你是什么时候来的？",
+          "py": "Nǐ shì shénme shíhou lái de?",
+          "en": "When did you arrive?",
+          "tiles": [
+            "我",
+            "是",
+            "昨天",
+            "来",
+            "的"
+          ],
+          "reply": "我是昨天来的。",
+          "rpy": "Wǒ shì zuótiān lái de.",
+          "ren": "I arrived yesterday.",
+          "km": "ខ្ញុំបានមកដល់ម្សិលមិញ។",
+          "why": "昨天 sits between 是 and 来 to highlight when you arrived.",
+          "voice": "talk15-1-",
+          "partnerKm": "តើអ្នកបានមកដល់ពេលណា?",
+          "reasonKm": "ដាក់ 昨天 ចន្លោះ 是 និង 来 ដើម្បីបញ្ជាក់ពេលវេលា។"
+        },
+        {
+          "cn": "你们是在哪儿认识的？",
+          "py": "Nǐmen shì zài nǎr rènshi de?",
+          "en": "Where did you two meet?",
+          "tiles": [
+            "我们",
+            "是",
+            "在大学",
+            "认识",
+            "的"
+          ],
+          "reply": "我们是在大学认识的。",
+          "rpy": "Wǒmen shì zài dàxué rènshi de.",
+          "ren": "We met at university.",
+          "km": "យើងបានស្គាល់គ្នានៅសាកលវិទ្យាល័យ។",
+          "why": "The phrase 在大学 highlights where you met. 的 closes the pattern.",
+          "voice": "talk15-2-",
+          "partnerKm": "អ្នកទាំងពីរបានស្គាល់គ្នានៅឯណា?",
+          "reasonKm": "在大学 បញ្ជាក់ទីកន្លែងដែលបានស្គាល់គ្នា។ បញ្ចប់ដោយ 的។"
+        }
+      ]
+    },
+    "khmer": [
+      "ការធ្វើដំណើរ",
+      "ប្រធាន + 是 + ព័ត៌មានសំខាន់ + កិរិយាសព្ទ + 的",
+      "ពេលគេដឹងហើយថាអ្វីមួយបានកើតឡើង ប្រើ 是…的 ដើម្បីបញ្ជាក់ថាពេលណា នៅឯណា ឬតាមរបៀបណា។",
+      "ក្នុង 我是坐飞机来的 ព័ត៌មានសំខាន់គឺ 坐飞机 មានន័យថា «តាមយន្តហោះ»។ ពេលប្រាប់កាលបរិច្ឆេទ ដាក់ឆ្នាំមុនខែ និងថ្ងៃ។",
+      "ព្យាង្គទាំងពីរនៃ fēijī ខ្ពស់ស្មើ។ ក្នុង 一起 អាន 一 ថា yì។",
+      "មកដល់ប៉េកាំង",
+      "អ្នកមកទីនេះតាមអ្វី?",
+      "តើអ្នកបានមកដល់ពេលណា?",
+      "អ្នកទាំងពីរបានស្គាល់គ្នានៅឯណា?"
+    ]
+  }
+]

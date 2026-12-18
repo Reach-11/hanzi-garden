@@ -1,0 +1,2372 @@
+{
+  "xiè": {
+    "s": "xiè",
+    "base": "xie",
+    "latin": "xie",
+    "initial": "x",
+    "final": "ie",
+    "tone": 4,
+    "km": "សៀ",
+    "id": "py/xie4"
+  },
+  "xie": {
+    "s": "xie",
+    "base": "xie",
+    "latin": "xie",
+    "initial": "x",
+    "final": "ie",
+    "tone": 0,
+    "km": "សៀ",
+    "id": "py/xie0"
+  },
+  "bù": {
+    "s": "bù",
+    "base": "bu",
+    "latin": "bu",
+    "initial": "b",
+    "final": "u",
+    "tone": 4,
+    "km": "ពូ",
+    "id": "py/bu4"
+  },
+  "bú": {
+    "s": "bú",
+    "base": "bu",
+    "latin": "bu",
+    "initial": "b",
+    "final": "u",
+    "tone": 2,
+    "km": "ពូ",
+    "id": "py/bu2"
+  },
+  "kè": {
+    "s": "kè",
+    "base": "ke",
+    "latin": "ke",
+    "initial": "k",
+    "final": "e",
+    "tone": 4,
+    "km": "ខឺ",
+    "id": "py/ke4"
+  },
+  "qi": {
+    "s": "qi",
+    "base": "qi",
+    "latin": "qi",
+    "initial": "q",
+    "final": "i",
+    "tone": 0,
+    "km": "ឈី",
+    "id": "py/qi0"
+  },
+  "zài": {
+    "s": "zài",
+    "base": "zai",
+    "latin": "zai",
+    "initial": "z",
+    "final": "ai",
+    "tone": 4,
+    "km": "ចាយ",
+    "id": "py/zai4"
+  },
+  "jiàn": {
+    "s": "jiàn",
+    "base": "jian",
+    "latin": "jian",
+    "initial": "j",
+    "final": "ian",
+    "tone": 4,
+    "km": "ជៀន",
+    "id": "py/jian4"
+  },
+  "nǐ": {
+    "s": "nǐ",
+    "base": "ni",
+    "latin": "ni",
+    "initial": "n",
+    "final": "i",
+    "tone": 3,
+    "km": "នី",
+    "id": "py/ni3"
+  },
+  "hǎo": {
+    "s": "hǎo",
+    "base": "hao",
+    "latin": "hao",
+    "initial": "h",
+    "final": "ao",
+    "tone": 3,
+    "km": "ហាវ",
+    "id": "py/hao3"
+  },
+  "nín": {
+    "s": "nín",
+    "base": "nin",
+    "latin": "nin",
+    "initial": "n",
+    "final": "in",
+    "tone": 2,
+    "km": "នីន",
+    "id": "py/nin2"
+  },
+  "men": {
+    "s": "men",
+    "base": "men",
+    "latin": "men",
+    "initial": "m",
+    "final": "en",
+    "tone": 0,
+    "km": "មិន",
+    "id": "py/men0"
+  },
+  "duì": {
+    "s": "duì",
+    "base": "dui",
+    "latin": "dui",
+    "initial": "d",
+    "final": "ui",
+    "tone": 4,
+    "km": "ទុយ",
+    "id": "py/dui4"
+  },
+  "bu": {
+    "s": "bu",
+    "base": "bu",
+    "latin": "bu",
+    "initial": "b",
+    "final": "u",
+    "tone": 0,
+    "km": "ពូ",
+    "id": "py/bu0"
+  },
+  "qǐ": {
+    "s": "qǐ",
+    "base": "qi",
+    "latin": "qi",
+    "initial": "q",
+    "final": "i",
+    "tone": 3,
+    "km": "ឈី",
+    "id": "py/qi3"
+  },
+  "méi": {
+    "s": "méi",
+    "base": "mei",
+    "latin": "mei",
+    "initial": "m",
+    "final": "ei",
+    "tone": 2,
+    "km": "ម៉េយ",
+    "id": "py/mei2"
+  },
+  "guān": {
+    "s": "guān",
+    "base": "guan",
+    "latin": "guan",
+    "initial": "g",
+    "final": "uan",
+    "tone": 1,
+    "km": "ក្វាន",
+    "id": "py/guan1"
+  },
+  "xi": {
+    "s": "xi",
+    "base": "xi",
+    "latin": "xi",
+    "initial": "x",
+    "final": "i",
+    "tone": 0,
+    "km": "ស៊ី",
+    "id": "py/xi0"
+  },
+  "jiào": {
+    "s": "jiào",
+    "base": "jiao",
+    "latin": "jiao",
+    "initial": "j",
+    "final": "iao",
+    "tone": 4,
+    "km": "ជាវ",
+    "id": "py/jiao4"
+  },
+  "shén": {
+    "s": "shén",
+    "base": "shen",
+    "latin": "shen",
+    "initial": "sh",
+    "final": "en",
+    "tone": 2,
+    "km": "សិន",
+    "id": "py/shen2"
+  },
+  "me": {
+    "s": "me",
+    "base": "me",
+    "latin": "me",
+    "initial": "m",
+    "final": "e",
+    "tone": 0,
+    "km": "ម៉ឺ",
+    "id": "py/me0"
+  },
+  "míng": {
+    "s": "míng",
+    "base": "ming",
+    "latin": "ming",
+    "initial": "m",
+    "final": "ing",
+    "tone": 2,
+    "km": "មីង",
+    "id": "py/ming2"
+  },
+  "zi": {
+    "s": "zi",
+    "base": "zi",
+    "latin": "zi",
+    "initial": "z",
+    "final": "i",
+    "tone": 0,
+    "km": "ចឺ",
+    "id": "py/zi0"
+  },
+  "wǒ": {
+    "s": "wǒ",
+    "base": "wo",
+    "latin": "wo",
+    "initial": "",
+    "final": "uo",
+    "tone": 3,
+    "km": "វ៉ោ",
+    "id": "py/wo3"
+  },
+  "shì": {
+    "s": "shì",
+    "base": "shi",
+    "latin": "shi",
+    "initial": "sh",
+    "final": "i",
+    "tone": 4,
+    "km": "ស៊ឺ",
+    "id": "py/shi4"
+  },
+  "lǎo": {
+    "s": "lǎo",
+    "base": "lao",
+    "latin": "lao",
+    "initial": "l",
+    "final": "ao",
+    "tone": 3,
+    "km": "ឡាវ",
+    "id": "py/lao3"
+  },
+  "shī": {
+    "s": "shī",
+    "base": "shi",
+    "latin": "shi",
+    "initial": "sh",
+    "final": "i",
+    "tone": 1,
+    "km": "ស៊ឺ",
+    "id": "py/shi1"
+  },
+  "ma": {
+    "s": "ma",
+    "base": "ma",
+    "latin": "ma",
+    "initial": "m",
+    "final": "a",
+    "tone": 0,
+    "km": "ម៉ា",
+    "id": "py/ma0"
+  },
+  "xué": {
+    "s": "xué",
+    "base": "xue",
+    "latin": "xue",
+    "initial": "x",
+    "final": "üe",
+    "tone": 2,
+    "km": "ស្វៀ",
+    "id": "py/xue2"
+  },
+  "sheng": {
+    "s": "sheng",
+    "base": "sheng",
+    "latin": "sheng",
+    "initial": "sh",
+    "final": "eng",
+    "tone": 0,
+    "km": "សឹង",
+    "id": "py/sheng0"
+  },
+  "rén": {
+    "s": "rén",
+    "base": "ren",
+    "latin": "ren",
+    "initial": "r",
+    "final": "en",
+    "tone": 2,
+    "km": "រិន",
+    "id": "py/ren2"
+  },
+  "Lǐ": {
+    "s": "Lǐ",
+    "base": "li",
+    "latin": "li",
+    "initial": "l",
+    "final": "i",
+    "tone": 3,
+    "km": "លី",
+    "id": "py/li3"
+  },
+  "Yuè": {
+    "s": "Yuè",
+    "base": "yue",
+    "latin": "yue",
+    "initial": "",
+    "final": "üe",
+    "tone": 4,
+    "km": "យ្វៀ",
+    "id": "py/yue4"
+  },
+  "Zhōng": {
+    "s": "Zhōng",
+    "base": "zhong",
+    "latin": "zhong",
+    "initial": "zh",
+    "final": "ong",
+    "tone": 1,
+    "km": "ចុង",
+    "id": "py/zhong1"
+  },
+  "guó": {
+    "s": "guó",
+    "base": "guo",
+    "latin": "guo",
+    "initial": "g",
+    "final": "uo",
+    "tone": 2,
+    "km": "កួ",
+    "id": "py/guo2"
+  },
+  "Měi": {
+    "s": "Měi",
+    "base": "mei",
+    "latin": "mei",
+    "initial": "m",
+    "final": "ei",
+    "tone": 3,
+    "km": "ម៉េយ",
+    "id": "py/mei3"
+  },
+  "tā": {
+    "s": "tā",
+    "base": "ta",
+    "latin": "ta",
+    "initial": "t",
+    "final": "a",
+    "tone": 1,
+    "km": "ថា",
+    "id": "py/ta1"
+  },
+  "shéi": {
+    "s": "shéi",
+    "base": "shei",
+    "latin": "shei",
+    "initial": "sh",
+    "final": "ei",
+    "tone": 2,
+    "km": "សេយ",
+    "id": "py/shei2"
+  },
+  "de": {
+    "s": "de",
+    "base": "de",
+    "latin": "de",
+    "initial": "d",
+    "final": "e",
+    "tone": 0,
+    "km": "តឺ",
+    "id": "py/de0"
+  },
+  "Hàn": {
+    "s": "Hàn",
+    "base": "han",
+    "latin": "han",
+    "initial": "h",
+    "final": "an",
+    "tone": 4,
+    "km": "ហាន",
+    "id": "py/han4"
+  },
+  "yǔ": {
+    "s": "yǔ",
+    "base": "yu",
+    "latin": "yu",
+    "initial": "",
+    "final": "ü",
+    "tone": 3,
+    "km": "យុយ",
+    "id": "py/yu3"
+  },
+  "nǎ": {
+    "s": "nǎ",
+    "base": "na",
+    "latin": "na",
+    "initial": "n",
+    "final": "a",
+    "tone": 3,
+    "km": "ណា",
+    "id": "py/na3"
+  },
+  "ne": {
+    "s": "ne",
+    "base": "ne",
+    "latin": "ne",
+    "initial": "n",
+    "final": "e",
+    "tone": 0,
+    "km": "ណឺ",
+    "id": "py/ne0"
+  },
+  "tóng": {
+    "s": "tóng",
+    "base": "tong",
+    "latin": "tong",
+    "initial": "t",
+    "final": "ong",
+    "tone": 2,
+    "km": "ថុង",
+    "id": "py/tong2"
+  },
+  "péng": {
+    "s": "péng",
+    "base": "peng",
+    "latin": "peng",
+    "initial": "p",
+    "final": "eng",
+    "tone": 2,
+    "km": "ផឹង",
+    "id": "py/peng2"
+  },
+  "you": {
+    "s": "you",
+    "base": "you",
+    "latin": "you",
+    "initial": "",
+    "final": "iu",
+    "tone": 0,
+    "km": "យ៉ូវ",
+    "id": "py/you0"
+  },
+  "jiā": {
+    "s": "jiā",
+    "base": "jia",
+    "latin": "jia",
+    "initial": "j",
+    "final": "ia",
+    "tone": 1,
+    "km": "ជា",
+    "id": "py/jia1"
+  },
+  "yǒu": {
+    "s": "yǒu",
+    "base": "you",
+    "latin": "you",
+    "initial": "",
+    "final": "iu",
+    "tone": 3,
+    "km": "យ៉ូវ",
+    "id": "py/you3"
+  },
+  "kǒu": {
+    "s": "kǒu",
+    "base": "kou",
+    "latin": "kou",
+    "initial": "k",
+    "final": "ou",
+    "tone": 3,
+    "km": "ខូវ",
+    "id": "py/kou3"
+  },
+  "nǚ": {
+    "s": "nǚ",
+    "base": "nv",
+    "latin": "nü",
+    "initial": "n",
+    "final": "ü",
+    "tone": 3,
+    "km": "នុយ",
+    "id": "py/nv3"
+  },
+  "ér": {
+    "s": "ér",
+    "base": "er",
+    "latin": "er",
+    "initial": "",
+    "final": "er",
+    "tone": 2,
+    "km": "អ៊ឺរ",
+    "id": "py/er2"
+  },
+  "jǐ": {
+    "s": "jǐ",
+    "base": "ji",
+    "latin": "ji",
+    "initial": "j",
+    "final": "i",
+    "tone": 3,
+    "km": "ជី",
+    "id": "py/ji3"
+  },
+  "suì": {
+    "s": "suì",
+    "base": "sui",
+    "latin": "sui",
+    "initial": "s",
+    "final": "ui",
+    "tone": 4,
+    "km": "ស៊ុយ",
+    "id": "py/sui4"
+  },
+  "le": {
+    "s": "le",
+    "base": "le",
+    "latin": "le",
+    "initial": "l",
+    "final": "e",
+    "tone": 0,
+    "km": "ឡឺ",
+    "id": "py/le0"
+  },
+  "jīn": {
+    "s": "jīn",
+    "base": "jin",
+    "latin": "jin",
+    "initial": "j",
+    "final": "in",
+    "tone": 1,
+    "km": "ជិន",
+    "id": "py/jin1"
+  },
+  "nián": {
+    "s": "nián",
+    "base": "nian",
+    "latin": "nian",
+    "initial": "n",
+    "final": "ian",
+    "tone": 2,
+    "km": "នៀន",
+    "id": "py/nian2"
+  },
+  "duō": {
+    "s": "duō",
+    "base": "duo",
+    "latin": "duo",
+    "initial": "d",
+    "final": "uo",
+    "tone": 1,
+    "km": "តួ",
+    "id": "py/duo1"
+  },
+  "dà": {
+    "s": "dà",
+    "base": "da",
+    "latin": "da",
+    "initial": "d",
+    "final": "a",
+    "tone": 4,
+    "km": "តា",
+    "id": "py/da4"
+  },
+  "yī": {
+    "s": "yī",
+    "base": "yi",
+    "latin": "yi",
+    "initial": "",
+    "final": "i",
+    "tone": 1,
+    "km": "អ៊ី",
+    "id": "py/yi1"
+  },
+  "èr": {
+    "s": "èr",
+    "base": "er",
+    "latin": "er",
+    "initial": "",
+    "final": "er",
+    "tone": 4,
+    "km": "អ៊ឺរ",
+    "id": "py/er4"
+  },
+  "sān": {
+    "s": "sān",
+    "base": "san",
+    "latin": "san",
+    "initial": "s",
+    "final": "an",
+    "tone": 1,
+    "km": "សាន",
+    "id": "py/san1"
+  },
+  "sì": {
+    "s": "sì",
+    "base": "si",
+    "latin": "si",
+    "initial": "s",
+    "final": "i",
+    "tone": 4,
+    "km": "ស៊ឺ",
+    "id": "py/si4"
+  },
+  "wǔ": {
+    "s": "wǔ",
+    "base": "wu",
+    "latin": "wu",
+    "initial": "",
+    "final": "u",
+    "tone": 3,
+    "km": "អ៊ូ",
+    "id": "py/wu3"
+  },
+  "liù": {
+    "s": "liù",
+    "base": "liu",
+    "latin": "liu",
+    "initial": "l",
+    "final": "iu",
+    "tone": 4,
+    "km": "លីវ",
+    "id": "py/liu4"
+  },
+  "qī": {
+    "s": "qī",
+    "base": "qi",
+    "latin": "qi",
+    "initial": "q",
+    "final": "i",
+    "tone": 1,
+    "km": "ឈី",
+    "id": "py/qi1"
+  },
+  "bā": {
+    "s": "bā",
+    "base": "ba",
+    "latin": "ba",
+    "initial": "b",
+    "final": "a",
+    "tone": 1,
+    "km": "ប៉ា",
+    "id": "py/ba1"
+  },
+  "jiǔ": {
+    "s": "jiǔ",
+    "base": "jiu",
+    "latin": "jiu",
+    "initial": "j",
+    "final": "iu",
+    "tone": 3,
+    "km": "ជីវ",
+    "id": "py/jiu3"
+  },
+  "shí": {
+    "s": "shí",
+    "base": "shi",
+    "latin": "shi",
+    "initial": "sh",
+    "final": "i",
+    "tone": 2,
+    "km": "ស៊ឺ",
+    "id": "py/shi2"
+  },
+  "huì": {
+    "s": "huì",
+    "base": "hui",
+    "latin": "hui",
+    "initial": "h",
+    "final": "ui",
+    "tone": 4,
+    "km": "ហ៊ុយ",
+    "id": "py/hui4"
+  },
+  "shuō": {
+    "s": "shuō",
+    "base": "shuo",
+    "latin": "shuo",
+    "initial": "sh",
+    "final": "uo",
+    "tone": 1,
+    "km": "សួ",
+    "id": "py/shuo1"
+  },
+  "mā": {
+    "s": "mā",
+    "base": "ma",
+    "latin": "ma",
+    "initial": "m",
+    "final": "a",
+    "tone": 1,
+    "km": "ម៉ា",
+    "id": "py/ma1"
+  },
+  "cài": {
+    "s": "cài",
+    "base": "cai",
+    "latin": "cai",
+    "initial": "c",
+    "final": "ai",
+    "tone": 4,
+    "km": "ឆាយ",
+    "id": "py/cai4"
+  },
+  "hěn": {
+    "s": "hěn",
+    "base": "hen",
+    "latin": "hen",
+    "initial": "h",
+    "final": "en",
+    "tone": 3,
+    "km": "ហិន",
+    "id": "py/hen3"
+  },
+  "chī": {
+    "s": "chī",
+    "base": "chi",
+    "latin": "chi",
+    "initial": "ch",
+    "final": "i",
+    "tone": 1,
+    "km": "ឈឺ",
+    "id": "py/chi1"
+  },
+  "zuò": {
+    "s": "zuò",
+    "base": "zuo",
+    "latin": "zuo",
+    "initial": "z",
+    "final": "uo",
+    "tone": 4,
+    "km": "ចួ",
+    "id": "py/zuo4"
+  },
+  "xiě": {
+    "s": "xiě",
+    "base": "xie",
+    "latin": "xie",
+    "initial": "x",
+    "final": "ie",
+    "tone": 3,
+    "km": "សៀ",
+    "id": "py/xie3"
+  },
+  "zì": {
+    "s": "zì",
+    "base": "zi",
+    "latin": "zi",
+    "initial": "z",
+    "final": "i",
+    "tone": 4,
+    "km": "ចឺ",
+    "id": "py/zi4"
+  },
+  "zěn": {
+    "s": "zěn",
+    "base": "zen",
+    "latin": "zen",
+    "initial": "z",
+    "final": "en",
+    "tone": 3,
+    "km": "ចិន",
+    "id": "py/zen3"
+  },
+  "dú": {
+    "s": "dú",
+    "base": "du",
+    "latin": "du",
+    "initial": "d",
+    "final": "u",
+    "tone": 2,
+    "km": "ទូ",
+    "id": "py/du2"
+  },
+  "qǐng": {
+    "s": "qǐng",
+    "base": "qing",
+    "latin": "qing",
+    "initial": "q",
+    "final": "ing",
+    "tone": 3,
+    "km": "ឈីង",
+    "id": "py/qing3"
+  },
+  "wèn": {
+    "s": "wèn",
+    "base": "wen",
+    "latin": "wen",
+    "initial": "",
+    "final": "un",
+    "tone": 4,
+    "km": "វិន",
+    "id": "py/wen4"
+  },
+  "tiān": {
+    "s": "tiān",
+    "base": "tian",
+    "latin": "tian",
+    "initial": "t",
+    "final": "ian",
+    "tone": 1,
+    "km": "ធៀន",
+    "id": "py/tian1"
+  },
+  "hào": {
+    "s": "hào",
+    "base": "hao",
+    "latin": "hao",
+    "initial": "h",
+    "final": "ao",
+    "tone": 4,
+    "km": "ហាវ",
+    "id": "py/hao4"
+  },
+  "yuè": {
+    "s": "yuè",
+    "base": "yue",
+    "latin": "yue",
+    "initial": "",
+    "final": "üe",
+    "tone": 4,
+    "km": "យ្វៀ",
+    "id": "py/yue4"
+  },
+  "xīng": {
+    "s": "xīng",
+    "base": "xing",
+    "latin": "xing",
+    "initial": "x",
+    "final": "ing",
+    "tone": 1,
+    "km": "ស៊ីង",
+    "id": "py/xing1"
+  },
+  "zuó": {
+    "s": "zuó",
+    "base": "zuo",
+    "latin": "zuo",
+    "initial": "z",
+    "final": "uo",
+    "tone": 2,
+    "km": "ចួ",
+    "id": "py/zuo2"
+  },
+  "qù": {
+    "s": "qù",
+    "base": "qu",
+    "latin": "qu",
+    "initial": "q",
+    "final": "ü",
+    "tone": 4,
+    "km": "ឈុយ",
+    "id": "py/qu4"
+  },
+  "xiào": {
+    "s": "xiào",
+    "base": "xiao",
+    "latin": "xiao",
+    "initial": "x",
+    "final": "iao",
+    "tone": 4,
+    "km": "សៀវ",
+    "id": "py/xiao4"
+  },
+  "kàn": {
+    "s": "kàn",
+    "base": "kan",
+    "latin": "kan",
+    "initial": "k",
+    "final": "an",
+    "tone": 4,
+    "km": "ខាន",
+    "id": "py/kan4"
+  },
+  "shū": {
+    "s": "shū",
+    "base": "shu",
+    "latin": "shu",
+    "initial": "sh",
+    "final": "u",
+    "tone": 1,
+    "km": "ស៊ូ",
+    "id": "py/shu1"
+  },
+  "xiǎng": {
+    "s": "xiǎng",
+    "base": "xiang",
+    "latin": "xiang",
+    "initial": "x",
+    "final": "iang",
+    "tone": 3,
+    "km": "សៀង",
+    "id": "py/xiang3"
+  },
+  "hē": {
+    "s": "hē",
+    "base": "he",
+    "latin": "he",
+    "initial": "h",
+    "final": "e",
+    "tone": 1,
+    "km": "ហឺ",
+    "id": "py/he1"
+  },
+  "chá": {
+    "s": "chá",
+    "base": "cha",
+    "latin": "cha",
+    "initial": "ch",
+    "final": "a",
+    "tone": 2,
+    "km": "ឆា",
+    "id": "py/cha2"
+  },
+  "mǐ": {
+    "s": "mǐ",
+    "base": "mi",
+    "latin": "mi",
+    "initial": "m",
+    "final": "i",
+    "tone": 3,
+    "km": "មី",
+    "id": "py/mi3"
+  },
+  "fàn": {
+    "s": "fàn",
+    "base": "fan",
+    "latin": "fan",
+    "initial": "f",
+    "final": "an",
+    "tone": 4,
+    "km": "ហ្វាន",
+    "id": "py/fan4"
+  },
+  "xià": {
+    "s": "xià",
+    "base": "xia",
+    "latin": "xia",
+    "initial": "x",
+    "final": "ia",
+    "tone": 4,
+    "km": "សៀ",
+    "id": "py/xia4"
+  },
+  "shāng": {
+    "s": "shāng",
+    "base": "shang",
+    "latin": "shang",
+    "initial": "sh",
+    "final": "ang",
+    "tone": 1,
+    "km": "សាង",
+    "id": "py/shang1"
+  },
+  "diàn": {
+    "s": "diàn",
+    "base": "dian",
+    "latin": "dian",
+    "initial": "d",
+    "final": "ian",
+    "tone": 4,
+    "km": "ទៀន",
+    "id": "py/dian4"
+  },
+  "mǎi": {
+    "s": "mǎi",
+    "base": "mai",
+    "latin": "mai",
+    "initial": "m",
+    "final": "ai",
+    "tone": 3,
+    "km": "ម៉ាយ",
+    "id": "py/mai3"
+  },
+  "gè": {
+    "s": "gè",
+    "base": "ge",
+    "latin": "ge",
+    "initial": "g",
+    "final": "e",
+    "tone": 4,
+    "km": "កឺ",
+    "id": "py/ge4"
+  },
+  "bēi": {
+    "s": "bēi",
+    "base": "bei",
+    "latin": "bei",
+    "initial": "b",
+    "final": "ei",
+    "tone": 1,
+    "km": "ប៉ី",
+    "id": "py/bei1"
+  },
+  "zhè": {
+    "s": "zhè",
+    "base": "zhe",
+    "latin": "zhe",
+    "initial": "zh",
+    "final": "e",
+    "tone": 4,
+    "km": "ចឺ",
+    "id": "py/zhe4"
+  },
+  "shao": {
+    "s": "shao",
+    "base": "shao",
+    "latin": "shao",
+    "initial": "sh",
+    "final": "ao",
+    "tone": 0,
+    "km": "សាវ",
+    "id": "py/shao0"
+  },
+  "qián": {
+    "s": "qián",
+    "base": "qian",
+    "latin": "qian",
+    "initial": "q",
+    "final": "ian",
+    "tone": 2,
+    "km": "ឈៀន",
+    "id": "py/qian2"
+  },
+  "kuài": {
+    "s": "kuài",
+    "base": "kuai",
+    "latin": "kuai",
+    "initial": "k",
+    "final": "uai",
+    "tone": 4,
+    "km": "ខ្វាយ",
+    "id": "py/kuai4"
+  },
+  "nà": {
+    "s": "nà",
+    "base": "na",
+    "latin": "na",
+    "initial": "n",
+    "final": "a",
+    "tone": 4,
+    "km": "ណា",
+    "id": "py/na4"
+  },
+  "xiǎo": {
+    "s": "xiǎo",
+    "base": "xiao",
+    "latin": "xiao",
+    "initial": "x",
+    "final": "iao",
+    "tone": 3,
+    "km": "សៀវ",
+    "id": "py/xiao3"
+  },
+  "māo": {
+    "s": "māo",
+    "base": "mao",
+    "latin": "mao",
+    "initial": "m",
+    "final": "ao",
+    "tone": 1,
+    "km": "ម៉ាវ",
+    "id": "py/mao1"
+  },
+  "nàr": {
+    "s": "nàr",
+    "base": "nar",
+    "latin": "nar",
+    "initial": "n",
+    "final": "ar",
+    "tone": 4,
+    "km": "ណារ",
+    "id": "py/nar4"
+  },
+  "gǒu": {
+    "s": "gǒu",
+    "base": "gou",
+    "latin": "gou",
+    "initial": "g",
+    "final": "ou",
+    "tone": 3,
+    "km": "កូវ",
+    "id": "py/gou3"
+  },
+  "yǐ": {
+    "s": "yǐ",
+    "base": "yi",
+    "latin": "yi",
+    "initial": "",
+    "final": "i",
+    "tone": 3,
+    "km": "អ៊ី",
+    "id": "py/yi3"
+  },
+  "mian": {
+    "s": "mian",
+    "base": "mian",
+    "latin": "mian",
+    "initial": "m",
+    "final": "ian",
+    "tone": 0,
+    "km": "មៀន",
+    "id": "py/mian0"
+  },
+  "nǎr": {
+    "s": "nǎr",
+    "base": "nar",
+    "latin": "nar",
+    "initial": "n",
+    "final": "ar",
+    "tone": 3,
+    "km": "ណារ",
+    "id": "py/nar3"
+  },
+  "gōng": {
+    "s": "gōng",
+    "base": "gong",
+    "latin": "gong",
+    "initial": "g",
+    "final": "ong",
+    "tone": 1,
+    "km": "កុង",
+    "id": "py/gong1"
+  },
+  "yuàn": {
+    "s": "yuàn",
+    "base": "yuan",
+    "latin": "yuan",
+    "initial": "",
+    "final": "üan",
+    "tone": 4,
+    "km": "យ្វៀន",
+    "id": "py/yuan4"
+  },
+  "shēng": {
+    "s": "shēng",
+    "base": "sheng",
+    "latin": "sheng",
+    "initial": "sh",
+    "final": "eng",
+    "tone": 1,
+    "km": "សឹង",
+    "id": "py/sheng1"
+  },
+  "bà": {
+    "s": "bà",
+    "base": "ba",
+    "latin": "ba",
+    "initial": "b",
+    "final": "a",
+    "tone": 4,
+    "km": "ប៉ា",
+    "id": "py/ba4"
+  },
+  "ba": {
+    "s": "ba",
+    "base": "ba",
+    "latin": "ba",
+    "initial": "b",
+    "final": "a",
+    "tone": 0,
+    "km": "ប៉ា",
+    "id": "py/ba0"
+  },
+  "zhuō": {
+    "s": "zhuō",
+    "base": "zhuo",
+    "latin": "zhuo",
+    "initial": "zh",
+    "final": "uo",
+    "tone": 1,
+    "km": "ចួ",
+    "id": "py/zhuo1"
+  },
+  "shàng": {
+    "s": "shàng",
+    "base": "shang",
+    "latin": "shang",
+    "initial": "sh",
+    "final": "ang",
+    "tone": 4,
+    "km": "សាង",
+    "id": "py/shang4"
+  },
+  "nǎo": {
+    "s": "nǎo",
+    "base": "nao",
+    "latin": "nao",
+    "initial": "n",
+    "final": "ao",
+    "tone": 3,
+    "km": "ណាវ",
+    "id": "py/nao3"
+  },
+  "hé": {
+    "s": "hé",
+    "base": "he",
+    "latin": "he",
+    "initial": "h",
+    "final": "e",
+    "tone": 2,
+    "km": "ហឺ",
+    "id": "py/he2"
+  },
+  "běn": {
+    "s": "běn",
+    "base": "ben",
+    "latin": "ben",
+    "initial": "b",
+    "final": "en",
+    "tone": 3,
+    "km": "ប៉ិន",
+    "id": "py/ben3"
+  },
+  "lǐ": {
+    "s": "lǐ",
+    "base": "li",
+    "latin": "li",
+    "initial": "l",
+    "final": "i",
+    "tone": 3,
+    "km": "លី",
+    "id": "py/li3"
+  },
+  "hòu": {
+    "s": "hòu",
+    "base": "hou",
+    "latin": "hou",
+    "initial": "h",
+    "final": "ou",
+    "tone": 4,
+    "km": "ហូវ",
+    "id": "py/hou4"
+  },
+  "zhèr": {
+    "s": "zhèr",
+    "base": "zher",
+    "latin": "zher",
+    "initial": "zh",
+    "final": "er",
+    "tone": 4,
+    "km": "ចឺរ",
+    "id": "py/zher4"
+  },
+  "néng": {
+    "s": "néng",
+    "base": "neng",
+    "latin": "neng",
+    "initial": "n",
+    "final": "eng",
+    "tone": 2,
+    "km": "នឹង",
+    "id": "py/neng2"
+  },
+  "Wáng": {
+    "s": "Wáng",
+    "base": "wang",
+    "latin": "wang",
+    "initial": "",
+    "final": "uang",
+    "tone": 2,
+    "km": "វ៉ាង",
+    "id": "py/wang2"
+  },
+  "Fāng": {
+    "s": "Fāng",
+    "base": "fang",
+    "latin": "fang",
+    "initial": "f",
+    "final": "ang",
+    "tone": 1,
+    "km": "ហ្វាង",
+    "id": "py/fang1"
+  },
+  "Xiè": {
+    "s": "Xiè",
+    "base": "xie",
+    "latin": "xie",
+    "initial": "x",
+    "final": "ie",
+    "tone": 4,
+    "km": "សៀ",
+    "id": "py/xie4"
+  },
+  "Péng": {
+    "s": "Péng",
+    "base": "peng",
+    "latin": "peng",
+    "initial": "p",
+    "final": "eng",
+    "tone": 2,
+    "km": "ផឹង",
+    "id": "py/peng2"
+  },
+  "xiàn": {
+    "s": "xiàn",
+    "base": "xian",
+    "latin": "xian",
+    "initial": "x",
+    "final": "ian",
+    "tone": 4,
+    "km": "សៀន",
+    "id": "py/xian4"
+  },
+  "diǎn": {
+    "s": "diǎn",
+    "base": "dian",
+    "latin": "dian",
+    "initial": "d",
+    "final": "ian",
+    "tone": 3,
+    "km": "ទៀន",
+    "id": "py/dian3"
+  },
+  "fēn": {
+    "s": "fēn",
+    "base": "fen",
+    "latin": "fen",
+    "initial": "f",
+    "final": "en",
+    "tone": 1,
+    "km": "ហ្វិន",
+    "id": "py/fen1"
+  },
+  "zhōng": {
+    "s": "zhōng",
+    "base": "zhong",
+    "latin": "zhong",
+    "initial": "zh",
+    "final": "ong",
+    "tone": 1,
+    "km": "ចុង",
+    "id": "py/zhong1"
+  },
+  "hou": {
+    "s": "hou",
+    "base": "hou",
+    "latin": "hou",
+    "initial": "h",
+    "final": "ou",
+    "tone": 0,
+    "km": "ហូវ",
+    "id": "py/hou0"
+  },
+  "huí": {
+    "s": "huí",
+    "base": "hui",
+    "latin": "hui",
+    "initial": "h",
+    "final": "ui",
+    "tone": 2,
+    "km": "ហ៊ុយ",
+    "id": "py/hui2"
+  },
+  "yǐng": {
+    "s": "yǐng",
+    "base": "ying",
+    "latin": "ying",
+    "initial": "",
+    "final": "ing",
+    "tone": 3,
+    "km": "អ៊ីង",
+    "id": "py/ying3"
+  },
+  "zhù": {
+    "s": "zhù",
+    "base": "zhu",
+    "latin": "zhu",
+    "initial": "zh",
+    "final": "u",
+    "tone": 4,
+    "km": "ជូ",
+    "id": "py/zhu4"
+  },
+  "Běi": {
+    "s": "Běi",
+    "base": "bei",
+    "latin": "bei",
+    "initial": "b",
+    "final": "ei",
+    "tone": 3,
+    "km": "ប៉ី",
+    "id": "py/bei3"
+  },
+  "jīng": {
+    "s": "jīng",
+    "base": "jing",
+    "latin": "jing",
+    "initial": "j",
+    "final": "ing",
+    "tone": 1,
+    "km": "ជីង",
+    "id": "py/jing1"
+  },
+  "qì": {
+    "s": "qì",
+    "base": "qi",
+    "latin": "qi",
+    "initial": "q",
+    "final": "i",
+    "tone": 4,
+    "km": "ឈី",
+    "id": "py/qi4"
+  },
+  "yàng": {
+    "s": "yàng",
+    "base": "yang",
+    "latin": "yang",
+    "initial": "",
+    "final": "iang",
+    "tone": 4,
+    "km": "យ៉ាង",
+    "id": "py/yang4"
+  },
+  "tài": {
+    "s": "tài",
+    "base": "tai",
+    "latin": "tai",
+    "initial": "t",
+    "final": "ai",
+    "tone": 4,
+    "km": "ថាយ",
+    "id": "py/tai4"
+  },
+  "rè": {
+    "s": "rè",
+    "base": "re",
+    "latin": "re",
+    "initial": "r",
+    "final": "e",
+    "tone": 4,
+    "km": "រ៉ឺ",
+    "id": "py/re4"
+  },
+  "lěng": {
+    "s": "lěng",
+    "base": "leng",
+    "latin": "leng",
+    "initial": "l",
+    "final": "eng",
+    "tone": 3,
+    "km": "ឡឹង",
+    "id": "py/leng3"
+  },
+  "jie": {
+    "s": "jie",
+    "base": "jie",
+    "latin": "jie",
+    "initial": "j",
+    "final": "ie",
+    "tone": 0,
+    "km": "ជៀ",
+    "id": "py/jie0"
+  },
+  "lái": {
+    "s": "lái",
+    "base": "lai",
+    "latin": "lai",
+    "initial": "l",
+    "final": "ai",
+    "tone": 2,
+    "km": "ឡាយ",
+    "id": "py/lai2"
+  },
+  "shēn": {
+    "s": "shēn",
+    "base": "shen",
+    "latin": "shen",
+    "initial": "sh",
+    "final": "en",
+    "tone": 1,
+    "km": "សិន",
+    "id": "py/shen1"
+  },
+  "tǐ": {
+    "s": "tǐ",
+    "base": "ti",
+    "latin": "ti",
+    "initial": "t",
+    "final": "i",
+    "tone": 3,
+    "km": "ធី",
+    "id": "py/ti3"
+  },
+  "ài": {
+    "s": "ài",
+    "base": "ai",
+    "latin": "ai",
+    "initial": "",
+    "final": "ai",
+    "tone": 4,
+    "km": "អាយ",
+    "id": "py/ai4"
+  },
+  "xiē": {
+    "s": "xiē",
+    "base": "xie",
+    "latin": "xie",
+    "initial": "x",
+    "final": "ie",
+    "tone": 1,
+    "km": "សៀ",
+    "id": "py/xie1"
+  },
+  "shuǐ": {
+    "s": "shuǐ",
+    "base": "shui",
+    "latin": "shui",
+    "initial": "sh",
+    "final": "ui",
+    "tone": 3,
+    "km": "ស៊ុយ",
+    "id": "py/shui3"
+  },
+  "guǒ": {
+    "s": "guǒ",
+    "base": "guo",
+    "latin": "guo",
+    "initial": "g",
+    "final": "uo",
+    "tone": 3,
+    "km": "កួ",
+    "id": "py/guo3"
+  },
+  "wèi": {
+    "s": "wèi",
+    "base": "wei",
+    "latin": "wei",
+    "initial": "",
+    "final": "ui",
+    "tone": 4,
+    "km": "វ៉េយ",
+    "id": "py/wei4"
+  },
+  "yě": {
+    "s": "yě",
+    "base": "ye",
+    "latin": "ye",
+    "initial": "",
+    "final": "ie",
+    "tone": 3,
+    "km": "យៀ",
+    "id": "py/ye3"
+  },
+  "xí": {
+    "s": "xí",
+    "base": "xi",
+    "latin": "xi",
+    "initial": "x",
+    "final": "i",
+    "tone": 2,
+    "km": "ស៊ី",
+    "id": "py/xi2"
+  },
+  "shuì": {
+    "s": "shuì",
+    "base": "shui",
+    "latin": "shui",
+    "initial": "sh",
+    "final": "ui",
+    "tone": 4,
+    "km": "ស៊ុយ",
+    "id": "py/shui4"
+  },
+  "xǐ": {
+    "s": "xǐ",
+    "base": "xi",
+    "latin": "xi",
+    "initial": "x",
+    "final": "i",
+    "tone": 3,
+    "km": "ស៊ី",
+    "id": "py/xi3"
+  },
+  "huan": {
+    "s": "huan",
+    "base": "huan",
+    "latin": "huan",
+    "initial": "h",
+    "final": "uan",
+    "tone": 0,
+    "km": "ហួន",
+    "id": "py/huan0"
+  },
+  "gěi": {
+    "s": "gěi",
+    "base": "gei",
+    "latin": "gei",
+    "initial": "g",
+    "final": "ei",
+    "tone": 3,
+    "km": "កេយ",
+    "id": "py/gei3"
+  },
+  "dǎ": {
+    "s": "dǎ",
+    "base": "da",
+    "latin": "da",
+    "initial": "d",
+    "final": "a",
+    "tone": 3,
+    "km": "តា",
+    "id": "py/da3"
+  },
+  "huà": {
+    "s": "huà",
+    "base": "hua",
+    "latin": "hua",
+    "initial": "h",
+    "final": "ua",
+    "tone": 4,
+    "km": "ហួ",
+    "id": "py/hua4"
+  },
+  "Dà": {
+    "s": "Dà",
+    "base": "da",
+    "latin": "da",
+    "initial": "d",
+    "final": "a",
+    "tone": 4,
+    "km": "តា",
+    "id": "py/da4"
+  },
+  "dōng": {
+    "s": "dōng",
+    "base": "dong",
+    "latin": "dong",
+    "initial": "d",
+    "final": "ong",
+    "tone": 1,
+    "km": "តុង",
+    "id": "py/dong1"
+  },
+  "yì": {
+    "s": "yì",
+    "base": "yi",
+    "latin": "yi",
+    "initial": "",
+    "final": "i",
+    "tone": 4,
+    "km": "អ៊ី",
+    "id": "py/yi4"
+  },
+  "diǎnr": {
+    "s": "diǎnr",
+    "base": "dianr",
+    "latin": "dianr",
+    "initial": "d",
+    "final": "ianr",
+    "tone": 3,
+    "km": "ទៀនរ",
+    "id": "py/dianr3"
+  },
+  "píng": {
+    "s": "píng",
+    "base": "ping",
+    "latin": "ping",
+    "initial": "p",
+    "final": "ing",
+    "tone": 2,
+    "km": "ភីង",
+    "id": "py/ping2"
+  },
+  "xiān": {
+    "s": "xiān",
+    "base": "xian",
+    "latin": "xian",
+    "initial": "x",
+    "final": "ian",
+    "tone": 1,
+    "km": "សៀន",
+    "id": "py/xian1"
+  },
+  "kāi": {
+    "s": "kāi",
+    "base": "kai",
+    "latin": "kai",
+    "initial": "k",
+    "final": "ai",
+    "tone": 1,
+    "km": "ខាយ",
+    "id": "py/kai1"
+  },
+  "chē": {
+    "s": "chē",
+    "base": "che",
+    "latin": "che",
+    "initial": "ch",
+    "final": "e",
+    "tone": 1,
+    "km": "ឆឺ",
+    "id": "py/che1"
+  },
+  "fu": {
+    "s": "fu",
+    "base": "fu",
+    "latin": "fu",
+    "initial": "f",
+    "final": "u",
+    "tone": 0,
+    "km": "ហ្វូ",
+    "id": "py/fu0"
+  },
+  "piào": {
+    "s": "piào",
+    "base": "piao",
+    "latin": "piao",
+    "initial": "p",
+    "final": "iao",
+    "tone": 4,
+    "km": "ភាវ",
+    "id": "py/piao4"
+  },
+  "liang": {
+    "s": "liang",
+    "base": "liang",
+    "latin": "liang",
+    "initial": "l",
+    "final": "iang",
+    "tone": 0,
+    "km": "លៀង",
+    "id": "py/liang0"
+  },
+  "a": {
+    "s": "a",
+    "base": "a",
+    "latin": "a",
+    "initial": "",
+    "final": "a",
+    "tone": 0,
+    "km": "អា",
+    "id": "py/a0"
+  },
+  "shǎo": {
+    "s": "shǎo",
+    "base": "shao",
+    "latin": "shao",
+    "initial": "sh",
+    "final": "ao",
+    "tone": 3,
+    "km": "សាវ",
+    "id": "py/shao3"
+  },
+  "dōu": {
+    "s": "dōu",
+    "base": "dou",
+    "latin": "dou",
+    "initial": "d",
+    "final": "ou",
+    "tone": 1,
+    "km": "តូវ",
+    "id": "py/dou1"
+  },
+  "Zhāng": {
+    "s": "Zhāng",
+    "base": "zhang",
+    "latin": "zhang",
+    "initial": "zh",
+    "final": "ang",
+    "tone": 1,
+    "km": "ចាង",
+    "id": "py/zhang1"
+  },
+  "rèn": {
+    "s": "rèn",
+    "base": "ren",
+    "latin": "ren",
+    "initial": "r",
+    "final": "en",
+    "tone": 4,
+    "km": "រិន",
+    "id": "py/ren4"
+  },
+  "shi": {
+    "s": "shi",
+    "base": "shi",
+    "latin": "shi",
+    "initial": "sh",
+    "final": "i",
+    "tone": 0,
+    "km": "ស៊ឺ",
+    "id": "py/shi0"
+  },
+  "chū": {
+    "s": "chū",
+    "base": "chu",
+    "latin": "chu",
+    "initial": "ch",
+    "final": "u",
+    "tone": 1,
+    "km": "ឈូ",
+    "id": "py/chu1"
+  },
+  "zū": {
+    "s": "zū",
+    "base": "zu",
+    "latin": "zu",
+    "initial": "z",
+    "final": "u",
+    "tone": 1,
+    "km": "ជូ",
+    "id": "py/zu1"
+  },
+  "gāo": {
+    "s": "gāo",
+    "base": "gao",
+    "latin": "gao",
+    "initial": "g",
+    "final": "ao",
+    "tone": 1,
+    "km": "កាវ",
+    "id": "py/gao1"
+  },
+  "xìng": {
+    "s": "xìng",
+    "base": "xing",
+    "latin": "xing",
+    "initial": "x",
+    "final": "ing",
+    "tone": 4,
+    "km": "ស៊ីង",
+    "id": "py/xing4"
+  },
+  "tīng": {
+    "s": "tīng",
+    "base": "ting",
+    "latin": "ting",
+    "initial": "t",
+    "final": "ing",
+    "tone": 1,
+    "km": "ធីង",
+    "id": "py/ting1"
+  },
+  "fēi": {
+    "s": "fēi",
+    "base": "fei",
+    "latin": "fei",
+    "initial": "f",
+    "final": "ei",
+    "tone": 1,
+    "km": "ហ្វេយ",
+    "id": "py/fei1"
+  },
+  "jī": {
+    "s": "jī",
+    "base": "ji",
+    "latin": "ji",
+    "initial": "j",
+    "final": "i",
+    "tone": 1,
+    "km": "ជី",
+    "id": "py/ji1"
+  },
+  "líng": {
+    "s": "líng",
+    "base": "ling",
+    "latin": "ling",
+    "initial": "l",
+    "final": "ing",
+    "tone": 2,
+    "km": "លីង",
+    "id": "py/ling2"
+  },
+  "liǎng": {
+    "s": "liǎng",
+    "base": "liang",
+    "latin": "liang",
+    "initial": "l",
+    "final": "iang",
+    "tone": 3,
+    "km": "លៀង",
+    "id": "py/liang3"
+  },
+  "yuán": {
+    "s": "yuán",
+    "base": "yuan",
+    "latin": "yuan",
+    "initial": "",
+    "final": "üan",
+    "tone": 2,
+    "km": "យ្វៀន",
+    "id": "py/yuan2"
+  },
+  "zhī": {
+    "s": "zhī",
+    "base": "zhi",
+    "latin": "zhi",
+    "initial": "zh",
+    "final": "i",
+    "tone": 1,
+    "km": "ជឺ",
+    "id": "py/zhi1"
+  },
+  "yāo": {
+    "s": "yāo",
+    "base": "yao",
+    "latin": "yao",
+    "initial": "",
+    "final": "iao",
+    "tone": 1,
+    "km": "យ៉ាវ",
+    "id": "py/yao1"
+  },
+  "huǒ": {
+    "s": "huǒ",
+    "base": "huo",
+    "latin": "huo",
+    "initial": "h",
+    "final": "uo",
+    "tone": 3,
+    "km": "ហួ",
+    "id": "py/huo3"
+  },
+  "zhàn": {
+    "s": "zhàn",
+    "base": "zhan",
+    "latin": "zhan",
+    "initial": "zh",
+    "final": "an",
+    "tone": 4,
+    "km": "ចាន",
+    "id": "py/zhan4"
+  },
+  "hái": {
+    "s": "hái",
+    "base": "hai",
+    "latin": "hai",
+    "initial": "h",
+    "final": "ai",
+    "tone": 2,
+    "km": "ហាយ",
+    "id": "py/hai2"
+  },
+  "měi": {
+    "s": "měi",
+    "base": "mei",
+    "latin": "mei",
+    "initial": "m",
+    "final": "ei",
+    "tone": 3,
+    "km": "ម៉េយ",
+    "id": "py/mei3"
+  },
+  "hàn": {
+    "s": "hàn",
+    "base": "han",
+    "latin": "han",
+    "initial": "h",
+    "final": "an",
+    "tone": 4,
+    "km": "ហាន",
+    "id": "py/han4"
+  },
+  "yí": {
+    "s": "yí",
+    "base": "yi",
+    "latin": "yi",
+    "initial": "",
+    "final": "i",
+    "tone": 2,
+    "km": "អ៊ី",
+    "id": "py/yi2"
+  },
+  "ge": {
+    "s": "ge",
+    "base": "ge",
+    "latin": "ge",
+    "initial": "g",
+    "final": "e",
+    "tone": 0,
+    "km": "កឺ",
+    "id": "py/ge0"
+  },
+  "shang": {
+    "s": "shang",
+    "base": "shang",
+    "latin": "shang",
+    "initial": "sh",
+    "final": "ang",
+    "tone": 0,
+    "km": "សាង",
+    "id": "py/shang0"
+  },
+  "tái": {
+    "s": "tái",
+    "base": "tai",
+    "latin": "tai",
+    "initial": "t",
+    "final": "ai",
+    "tone": 2,
+    "km": "ថាយ",
+    "id": "py/tai2"
+  },
+  "li": {
+    "s": "li",
+    "base": "li",
+    "latin": "li",
+    "initial": "l",
+    "final": "i",
+    "tone": 0,
+    "km": "លី",
+    "id": "py/li0"
+  },
+  "wáng": {
+    "s": "wáng",
+    "base": "wang",
+    "latin": "wang",
+    "initial": "",
+    "final": "uang",
+    "tone": 2,
+    "km": "វ៉ាង",
+    "id": "py/wang2"
+  },
+  "fāng": {
+    "s": "fāng",
+    "base": "fang",
+    "latin": "fang",
+    "initial": "f",
+    "final": "ang",
+    "tone": 1,
+    "km": "ហ្វាង",
+    "id": "py/fang1"
+  },
+  "běi": {
+    "s": "běi",
+    "base": "bei",
+    "latin": "bei",
+    "initial": "b",
+    "final": "ei",
+    "tone": 3,
+    "km": "ប៉ី",
+    "id": "py/bei3"
+  },
+  "shǒu": {
+    "s": "shǒu",
+    "base": "shou",
+    "latin": "shou",
+    "initial": "sh",
+    "final": "ou",
+    "tone": 3,
+    "km": "សូវ",
+    "id": "py/shou3"
+  },
+  "dū": {
+    "s": "dū",
+    "base": "du",
+    "latin": "du",
+    "initial": "d",
+    "final": "u",
+    "tone": 1,
+    "km": "ទូ",
+    "id": "py/du1"
+  },
+  "zhāng": {
+    "s": "zhāng",
+    "base": "zhang",
+    "latin": "zhang",
+    "initial": "zh",
+    "final": "ang",
+    "tone": 1,
+    "km": "ចាង",
+    "id": "py/zhang1"
+  },
+  "zhēn": {
+    "s": "zhēn",
+    "base": "zhen",
+    "latin": "zhen",
+    "initial": "zh",
+    "final": "en",
+    "tone": 1,
+    "km": "ចិន",
+    "id": "py/zhen1"
+  },
+  "mèi": {
+    "s": "mèi",
+    "base": "mei",
+    "latin": "mei",
+    "initial": "m",
+    "final": "ei",
+    "tone": 4,
+    "km": "ម៉េយ",
+    "id": "py/mei4"
+  },
+  "mei": {
+    "s": "mei",
+    "base": "mei",
+    "latin": "mei",
+    "initial": "m",
+    "final": "ei",
+    "tone": 0,
+    "km": "ម៉េយ",
+    "id": "py/mei0"
+  },
+  "wǎn": {
+    "s": "wǎn",
+    "base": "wan",
+    "latin": "wan",
+    "initial": "",
+    "final": "uan",
+    "tone": 3,
+    "km": "វ៉ាន",
+    "id": "py/wan3"
+  },
+  "pā": {
+    "s": "pā",
+    "base": "pa",
+    "latin": "pa",
+    "initial": "p",
+    "final": "a",
+    "tone": 1,
+    "km": "ផា",
+    "id": "py/pa1"
+  },
+  "dā": {
+    "s": "dā",
+    "base": "da",
+    "latin": "da",
+    "initial": "d",
+    "final": "a",
+    "tone": 1,
+    "km": "តា",
+    "id": "py/da1"
+  },
+  "gē": {
+    "s": "gē",
+    "base": "ge",
+    "latin": "ge",
+    "initial": "g",
+    "final": "e",
+    "tone": 1,
+    "km": "កឺ",
+    "id": "py/ge1"
+  },
+  "kē": {
+    "s": "kē",
+    "base": "ke",
+    "latin": "ke",
+    "initial": "k",
+    "final": "e",
+    "tone": 1,
+    "km": "ខឺ",
+    "id": "py/ke1"
+  },
+  "xī": {
+    "s": "xī",
+    "base": "xi",
+    "latin": "xi",
+    "initial": "x",
+    "final": "i",
+    "tone": 1,
+    "km": "ស៊ី",
+    "id": "py/xi1"
+  },
+  "zhā": {
+    "s": "zhā",
+    "base": "zha",
+    "latin": "zha",
+    "initial": "zh",
+    "final": "a",
+    "tone": 1,
+    "km": "ចា",
+    "id": "py/zha1"
+  },
+  "chā": {
+    "s": "chā",
+    "base": "cha",
+    "latin": "cha",
+    "initial": "ch",
+    "final": "a",
+    "tone": 1,
+    "km": "ឆា",
+    "id": "py/cha1"
+  },
+  "shā": {
+    "s": "shā",
+    "base": "sha",
+    "latin": "sha",
+    "initial": "sh",
+    "final": "a",
+    "tone": 1,
+    "km": "សា",
+    "id": "py/sha1"
+  },
+  "rì": {
+    "s": "rì",
+    "base": "ri",
+    "latin": "ri",
+    "initial": "r",
+    "final": "i",
+    "tone": 4,
+    "km": "រឺ",
+    "id": "py/ri4"
+  },
+  "zā": {
+    "s": "zā",
+    "base": "za",
+    "latin": "za",
+    "initial": "z",
+    "final": "a",
+    "tone": 1,
+    "km": "ចា",
+    "id": "py/za1"
+  },
+  "cā": {
+    "s": "cā",
+    "base": "ca",
+    "latin": "ca",
+    "initial": "c",
+    "final": "a",
+    "tone": 1,
+    "km": "ឆា",
+    "id": "py/ca1"
+  },
+  "sā": {
+    "s": "sā",
+    "base": "sa",
+    "latin": "sa",
+    "initial": "s",
+    "final": "a",
+    "tone": 1,
+    "km": "សា",
+    "id": "py/sa1"
+  },
+  "ā": {
+    "s": "ā",
+    "base": "a",
+    "latin": "a",
+    "initial": "",
+    "final": "a",
+    "tone": 1,
+    "km": "អា",
+    "id": "py/a1"
+  },
+  "bō": {
+    "s": "bō",
+    "base": "bo",
+    "latin": "bo",
+    "initial": "b",
+    "final": "o",
+    "tone": 1,
+    "km": "ប៉ូ",
+    "id": "py/bo1"
+  },
+  "ē": {
+    "s": "ē",
+    "base": "e",
+    "latin": "e",
+    "initial": "",
+    "final": "e",
+    "tone": 1,
+    "km": "អឺ",
+    "id": "py/e1"
+  },
+  "wū": {
+    "s": "wū",
+    "base": "wu",
+    "latin": "wu",
+    "initial": "",
+    "final": "u",
+    "tone": 1,
+    "km": "អ៊ូ",
+    "id": "py/wu1"
+  },
+  "huā": {
+    "s": "huā",
+    "base": "hua",
+    "latin": "hua",
+    "initial": "h",
+    "final": "ua",
+    "tone": 1,
+    "km": "ហួ",
+    "id": "py/hua1"
+  },
+  "máng": {
+    "s": "máng",
+    "base": "mang",
+    "latin": "mang",
+    "initial": "m",
+    "final": "ang",
+    "tone": 2,
+    "km": "ម៉ាង",
+    "id": "py/mang2"
+  },
+  "xióng": {
+    "s": "xióng",
+    "base": "xiong",
+    "latin": "xiong",
+    "initial": "x",
+    "final": "iong",
+    "tone": 2,
+    "km": "ស្យុង",
+    "id": "py/xiong2"
+  },
+  "huān": {
+    "s": "huān",
+    "base": "huan",
+    "latin": "huan",
+    "initial": "h",
+    "final": "uan",
+    "tone": 1,
+    "km": "ហួន",
+    "id": "py/huan1"
+  },
+  "chūn": {
+    "s": "chūn",
+    "base": "chun",
+    "latin": "chun",
+    "initial": "ch",
+    "final": "un",
+    "tone": 1,
+    "km": "ឈុន",
+    "id": "py/chun1"
+  },
+  "guāng": {
+    "s": "guāng",
+    "base": "guang",
+    "latin": "guang",
+    "initial": "g",
+    "final": "uang",
+    "tone": 1,
+    "km": "ក្វាង",
+    "id": "py/guang1"
+  },
+  "wēng": {
+    "s": "wēng",
+    "base": "weng",
+    "latin": "weng",
+    "initial": "",
+    "final": "ueng",
+    "tone": 1,
+    "km": "វឹង",
+    "id": "py/weng1"
+  },
+  "yún": {
+    "s": "yún",
+    "base": "yun",
+    "latin": "yun",
+    "initial": "",
+    "final": "ün",
+    "tone": 2,
+    "km": "យុន",
+    "id": "py/yun2"
+  },
+  "yú": {
+    "s": "yú",
+    "base": "yu",
+    "latin": "yu",
+    "initial": "",
+    "final": "ü",
+    "tone": 2,
+    "km": "យុយ",
+    "id": "py/yu2"
+  }
+}

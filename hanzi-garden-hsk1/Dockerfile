@@ -1,17 +1,24 @@
-FROM node:24-bookworm-slim
-
+FROM node:24-bookworm-slim AS build
 WORKDIR /app
-ENV NODE_ENV=production HOME=/home/node
-
-# The local server uses Node's built-in SQLite and TypeScript support.
-COPY local/server.mjs ./local/
-COPY app/api/progress/store.ts ./app/api/progress/
-COPY drizzle/0000_progress.sql ./drizzle/
-COPY shell.html ./
+ENV NEXT_TELEMETRY_DISABLED=1 GARDEN_STANDALONE=1
+COPY package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY tsconfig.json next.config.ts ./
+COPY app/ ./app/
+COPY components/ ./components/
+COPY data/ ./data/
+COPY lib/ ./lib/
 COPY public/ ./public/
+RUN npm run build
+
+FROM node:24-bookworm-slim AS runtime
+WORKDIR /app
+ENV NODE_ENV=production HOME=/home/node NEXT_TELEMETRY_DISABLED=1 HOSTNAME=0.0.0.0 PORT=3000
+COPY --from=build /app/.next/standalone/ ./
+COPY --from=build /app/.next/static/ ./.next/static/
+COPY --from=build /app/public/ ./public/
 
 USER node
 RUN mkdir -m 700 /home/node/.hanzi-garden-hsk1
-
 EXPOSE 3000
-CMD ["node", "local/server.mjs", "--docker"]
+CMD ["node", "server.js"]

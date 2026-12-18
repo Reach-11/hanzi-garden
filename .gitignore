@@ -1,0 +1,6 @@
+# Keep the local study profile and database backups out of Git.
+*.sqlite*
+*.db
+*.db-*
+.env
+.env.local
