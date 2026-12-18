@@ -1,0 +1,31 @@
+name: hanzi-garden
+
+services:
+  garden:
+    build: ./hanzi-garden-hsk1
+    environment:
+      HANZI_PORT: "${HANZI_PORT:-3000}"
+    ports:
+      # The app checks the browser's exact host and port on every request.
+      - "127.0.0.1:${HANZI_PORT:-3000}:${HANZI_PORT:-3000}"
+    volumes:
+      - progress:/home/node/.hanzi-garden-hsk1
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - >-
+          fetch('http://127.0.0.1:' + process.env.HANZI_PORT + '/api/progress')
+          .then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))
+      interval: 10s
+      timeout: 4s
+      start_period: 5s
+      retries: 3
+
+volumes:
+  progress:

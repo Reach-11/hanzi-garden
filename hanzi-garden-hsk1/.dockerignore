@@ -1,0 +1,17 @@
+**
+!local/
+!local/server.mjs
+!app/
+!app/api/
+!app/api/progress/
+!app/api/progress/store.ts
+!drizzle/
+!drizzle/0000_progress.sql
+!shell.html
+!public/
+!public/**
+**/.env*
+**/*.sqlite*
+**/*.db
+**/*.pem
+**/*.key

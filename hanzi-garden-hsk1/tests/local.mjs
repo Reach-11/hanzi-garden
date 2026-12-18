@@ -1,4 +1,5 @@
 import {launch} from '../local/server.mjs'
+import {get as httpGet} from 'node:http'
 import {mkdtempSync,rmSync,readdirSync,readFileSync} from 'node:fs'
 import {tmpdir} from 'node:os'
 import {join} from 'node:path'
@@ -7,7 +8,7 @@ import vm from 'node:vm'
 
 const directory=mkdtempSync(join(tmpdir(),'garden-test-'))
  let instance
- const start=async()=>{instance=await launch({directory,port:0})}
+ const start=async(container=false)=>{instance=await launch({directory,port:0,container})}
  const stop=()=>new Promise(resolve=>instance.server.close(resolve))
  const get=(path,init)=>fetch(instance.origin+path,init)
  const api='/api/progress'
@@ -62,6 +63,25 @@ const directory=mkdtempSync(join(tmpdir(),'garden-test-'))
    assert.equal(second('pyTab()'),3)
    assert.equal(second('run().i'),1)
    assert.equal(second('done(2,"pinyin")'),1)
+
+   // Docker forwarding changes only the listener. Browser origins still have to match.
+   await stop()
+   await start(true)
+   assert.equal(instance.server.address().address,'0.0.0.0')
+   assert.equal(instance.origin,'http://127.0.0.1:'+instance.server.address().port)
+   assert.equal((await get('/')).status,200)
+   const foreignHost=await new Promise((resolve,reject)=>{
+     httpGet(instance.origin+api,{headers:{Host:'other.invalid'}},res=>{
+       res.resume()
+       resolve(res.statusCode)
+     }).on('error',reject)
+   })
+   assert.equal(foreignHost,403)
+   const saved=await (await get(api)).json()
+   assert.ok(saved.revision>0)
+   assert.equal((await put(saved,'https://other.invalid')).status,403)
+   assert.equal((await put(saved)).status,200)
+   console.log('Container listener, host checks and progress storage passed.')
    console.log(`Local server passed. Checked ${audio.length} audio files, byte ranges, local access, profile recovery and Lesson 2 quiz resume after a real SQLite restart.`)
  }finally{
    if(instance?.server.listening)await stop()

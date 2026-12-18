@@ -2,7 +2,15 @@
 
 Learn Mandarin using Khmer, English, Pinyin and audio. The 15 lessons contain 200 flashcards, 197 character demonstrations and 390 scored questions. The course opens at Lesson 2 with Lesson 1 available for review.
 
-## Start on Windows 11
+## Start with Docker Desktop
+
+Open the repository's top folder and double-click **Start-Hanzi-Garden-Docker.cmd**.
+Alternatively, run `docker compose up --build -d --wait` from the folder containing
+`compose.yaml` and open [http://127.0.0.1:3000/](http://127.0.0.1:3000/).
+Docker supplies Node.js 24 and stores progress in its own volume.
+See the [Docker instructions](../README.md) for details.
+
+## Start on Windows 11 without Docker
 
 1. Install [Node.js 24](https://nodejs.org/en/download) with npm. Reopen your terminal after installation.
 2. Extract the whole ZIP. Open the folder that contains this README and `package.json`.

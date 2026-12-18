@@ -68,7 +68,7 @@ const root = fileURLToPath(new URL('../',import.meta.url))
    res.writeHead(response.status,Object.fromEntries(response.headers)).end(await response.text())
  }
 
- export async function launch({port=3000,directory=defaultDir}={}){
+ export async function launch({port=3000,directory=defaultDir,container=false}={}){
    if(!Number.isInteger(port)||port<0||port>65535)throw Error('Choose a valid port from 1 to 65535.')
    mkdirSync(directory,{recursive:true,mode:0o700})
    const file=join(directory,'progress.sqlite')
@@ -102,14 +102,18 @@ const root = fileURLToPath(new URL('../',import.meta.url))
    server.once('close',()=>sqlite.close())
    await new Promise((ok,fail)=>{
      server.once('error',fail)
-     server.listen(port,'127.0.0.1',ok)
+     // Docker forwards to the container interface. Compose publishes only on the PC's loopback.
+     server.listen(port,container?'0.0.0.0':'127.0.0.1',ok)
    })
    return {server,origin:'http://127.0.0.1:'+server.address().port,file}
  }
 
  if(process.argv[1] && realpathSync(process.argv[1])===realpathSync(fileURLToPath(import.meta.url))){
    try{
-     const {server,origin,file}=await launch({port:Number(process.env.HANZI_PORT||3000)})
+     const {server,origin,file}=await launch({
+       port:Number(process.env.HANZI_PORT||3000),
+       container:process.argv.includes('--docker'),
+     })
      console.log(`\nHanzi Garden | HSK 1\nOpen ${origin}/\nProgress on this computer: ${file}\nLeave this window open. Press Ctrl+C to stop.\n`)
      if(process.platform==='win32'&&process.argv.includes('--open')){
        const browser=spawn('rundll32.exe',['url.dll,FileProtocolHandler',origin+'/'],{stdio:'ignore',detached:true})
