@@ -65,6 +65,31 @@ test('study, resume, review, dictionary, and mobile navigation', async ({ page }
   expect(errors).toEqual([])
 })
 
+for (const width of [1280, 375]) {
+  test(`word list keeps Close and search in view after scrolling at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 680 })
+    await page.goto('/')
+    await expect(page.locator('footer')).toContainText('Saved on this computer')
+    // The shared study profile may have resumed a final review.
+    await page.getByRole('navigation').getByRole('button', { name: 'Study', exact: true }).click()
+    const open = page.getByRole('button', { name: 'Word list', exact: true })
+    await open.click()
+    const dialog = page.getByRole('dialog')
+    const close = dialog.getByRole('button', { name: 'Close', exact: true })
+    const last = dialog.locator('.dictRow').last()
+    await last.scrollIntoViewIfNeeded()
+    await expect(last).toBeInViewport()
+    await expect(close).toBeInViewport({ ratio: 1 })
+    await expect(dialog.getByRole('searchbox')).toBeInViewport({ ratio: 1 })
+    await close.click()
+    await expect(dialog).toBeHidden()
+    await open.click()
+    await expect(dialog.locator('.dictRow').first()).toBeInViewport()
+    await page.keyboard.press('Escape')
+    await expect(dialog).toBeHidden()
+  })
+}
+
 test('a second client receives a conflict on stale writes', async ({ request, baseURL }) => {
   const api = '/api/progress'
   const { revision, data } = await (await request.get(api)).json()

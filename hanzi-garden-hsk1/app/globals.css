@@ -204,7 +204,12 @@ summary{font-weight:600}
 .prog{width:100%;padding:9px 3px}
 .prog .value{margin-left:auto;font-size:.9rem;white-space:nowrap}
 .history small{margin-left:auto}
-dialog{border:none;max-width:min(485px,92%);max-height:88dvh;border-radius:22px;padding:24px 27px;color:var(--ink);box-shadow:0 32px 100px #11281f25}
+dialog{--inset:27px;border:none;max-width:min(485px,92%);max-height:88dvh;border-radius:22px;padding:0;color:var(--ink);box-shadow:0 32px 100px #11281f25}
+dialog[open]{display:flex;flex-direction:column;overflow:hidden}
+.dialogHeader{flex:none;padding:18px var(--inset) 6px}
+.dialogClose{flex:none;min-height:44px;padding:0 14px;gap:6px;font-size:.9rem;border-radius:24px;background:var(--mint);color:var(--deep)}
+.dialogClose:hover{background:#d2f0e1}
+.dialogBody{overflow-y:auto;overscroll-behavior:contain;padding:0 var(--inset) var(--inset)}
 dialog::backdrop{background:#142c2670;backdrop-filter:blur(3px)}
 dialog p,article h3{margin:15px 0}
 dialog a{color:var(--deep)}
@@ -479,7 +484,8 @@ dialog .row .icon{margin-right:-6px}
  .pager button{font-size:.85rem;gap:6px}
  .hero.later h1 span{font-size:.89rem}
  .picklesson svg{display:none}
- dialog{padding:17px}
+ dialog{--inset:17px}
+ .dialogHeader{padding-top:12px}
 }
 @media(max-width:360px){
  nav button{font-size:.81rem;gap:3px;padding-inline:2px}.pager button{font-size:.79rem}

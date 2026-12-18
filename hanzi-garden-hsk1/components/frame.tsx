@@ -8,14 +8,15 @@ import { streak, words } from '@/lib/course'
 import { wrong } from '@/lib/progress'
 
 function Modal() {
-  const { dialog, close } = useGarden()
+  const { dialog, close, t } = useGarden()
   const ref = useRef<HTMLDialogElement>(null)
+  const body = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = ref.current
     if (!el) return
     if (dialog) {
       if (!el.open) el.showModal()
-      el.scrollTop = 0
+      if (body.current) body.current.scrollTop = 0
     } else el.close()
   }, [dialog])
   return (
@@ -38,11 +39,15 @@ function Modal() {
     >
       {dialog && (
         <>
-          <div className="row">
+          <div className="row dialogHeader">
             <h2 id="dt">{dialog.title}</h2>
-            <Action icon="X" label="Close" onClick={close} />
+            <Button className="dialogClose" icon="X" onClick={close}>
+              {t('Close')}
+            </Button>
           </div>
-          {dialog.body}
+          <div className="dialogBody" ref={body}>
+            {dialog.body}
+          </div>
         </>
       )}
     </dialog>
